@@ -1,0 +1,104 @@
+2026-12-04 13:56:34|   0.0|  0.0|INFORM|Version actuelle de FME : FME 2025.2.4.1 (20260409 - Build 25836 - WIN64)
+2026-12-04 13:56:34|   0.0|  0.0|INFORM|Heure du système : 20261204125635 UTC
+2026-12-04 13:56:34|   0.0|  0.0|INFORM|FME_HOME est 'C:\Program Files\FME\'
+2026-12-04 13:56:34|   0.0|  0.0|INFORM|Licence FME : FME Form (floating)
+2026-12-04 13:56:34|   0.0|  0.0|INFORM|Le nom d'hôte de la machine est : PC-COURS
+2026-12-04 13:56:34|   0.0|  0.0|INFORM|Nom de la locale du système d'exploitation : fr_FR
+2026-12-04 13:56:34|   0.0|  0.0|INFORM|Encodage de la locale du système d'exploitation : windows-1252
+2026-12-04 13:56:34|   0.0|  0.0|INFORM|Encodage du processus : UTF-8
+2026-12-04 13:56:34|   0.0|  0.0|INFORM|Version de l'API FME : '4.0 20250912'
+2026-12-04 13:56:34|   0.0|  0.0|INFORM|Configuration FME : FME_BASE est 'no'
+2026-12-04 13:56:34|   0.0|  0.0|INFORM|Configuration FME : FME_MF_DIR est '\\store-eleves.ensg.eu\nethome\M1GEOM26\AGUEYE/'
+2026-12-04 13:56:34|   0.0|  0.0|INFORM|Configuration FME : FME_MF_NAME est 'traitement des données.fmw'
+2026-12-04 13:56:34|   0.0|  0.0|INFORM|Configuration FME : FME_PRODUCT_NAME est 'FME(R) 2025.2.4.1'
+2026-12-04 13:56:34|   0.0|  0.0|INFORM|Système d'exploitation : Microsoft Windows 11 Éducation 64 bits (Build 26200)
+2026-12-04 13:56:34|   0.0|  0.0|INFORM|Plateforme FME : WIN64
+2026-12-04 13:56:34|   0.0|  0.0|INFORM|État du système : 31.78 GB d'espace disque disponible dans le dossier temporaire FME (C:\Users\FORMAT~1\AppData\Local\Temp\wbrun_1796385931105_9624\fmetmp_23)
+2026-12-04 13:56:34|   0.0|  0.0|INFORM|État du système : 31.69 GB de la mémoire physique disponible
+2026-12-04 13:56:34|   0.0|  0.0|INFORM|État du système : 126.76 GB de mémoire virtuelle disponible
+2026-12-04 13:56:34|   0.0|  0.0|INFORM|START - ProcessusID: 25668, utilisation maximale du processus memory : 70256 kB, utilisation actuelle du processus memory : 58888 kB
+2026-12-04 13:56:34|   0.0|  0.0|INFORM|Configuration FME : Les arguments de la ligne de commande sont `C:\Program Files\FME\fme.exe' `\\store-eleves.ensg.eu\nethome\M1GEOM26\AGUEYE\wb-xlate-1796388993282_9624' `--FME_LAUNCH_VIEWER_APP' `WORKBENCH' `LOG_STANDARDOUT' `YES' `LOG_TIMINGS' `YES' `LogCountServerName' `55157' `LOG_STANDARDOUT' `No' `WORKBENCH_LOG_SERVER' `55145'
+2026-12-04 13:56:34|   0.0|  0.0|INFORM|Configuration FME : Stockage de la connexion : 'C:\Users\Formation\AppData\Roaming\Safe Software\FME\'.
+2026-12-04 13:56:34|   0.0|  0.0|INFORM|Les dossiers partagés pour les formats sont : C:\Program Files\FME\datasources;D:\Documents\FME\Formats
+2026-12-04 13:56:34|   0.0|  0.0|INFORM|Les dossiers partagés pour les transformers sont : C:\Users\Formation\AppData\Roaming\Safe Software\FME\Packages\25836-win64\transformers;C:\Program Files\FME\transformers
+2026-12-04 13:56:34|   0.0|  0.0|INFORM|Les dossiers partagés pour les systèmes de coordonnées sont : D:\Documents\FME\CoordinateSystems
+2026-12-04 13:56:34|   0.0|  0.0|INFORM|Les dossiers partagés pour les exceptions de systèmes de coordonnées sont : D:\Documents\FME\CoordinateSystemExceptions
+2026-12-04 13:56:34|   0.0|  0.0|INFORM|Les dossiers partagés pour les remplacements de grille de systèmes de coordonnées sont : D:\Documents\FME\CoordinateSystemGridOverrides
+2026-12-04 13:56:34|   0.0|  0.0|INFORM|Les dossiers partagés pour les exceptions de transformation CS-MAP sont : D:\Documents\FME\CsmapTransformationExceptions
+2026-12-04 13:56:34|   0.0|  0.0|INFORM|Les dossiers partagés pour les catégories de transformers sont : D:\Documents\FME\TransformerCategories
+2026-12-04 13:56:34|   0.0|  0.0|INFORM|Configuration FME : Aucun système de coordonnées de destination défini
+2026-12-04 13:56:34|   0.0|  0.0|INFORM|Configuration FME : Le dossier de travail actuel est `\\store-eleves.ensg.eu\nethome\M1GEOM26\AGUEYE'
+2026-12-04 13:56:34|   0.0|  0.0|INFORM|Configuration FME : Le dossier temporaire est `C:\Users\FORMAT~1\AppData\Local\Temp\wbrun_1796385931105_9624\fmetmp_23', défini à partir de la variable d'environnement `FME_TEMP'
+2026-12-04 13:56:34|   0.0|  0.0|INFORM|Configuration FME : Le dossier de cache est 'C:\Users\FORMAT~1\AppData\Local\Temp'
+2026-12-04 13:56:34|   0.0|  0.0|INFORM|Configuration FME : FME_HOME est `C:\Program Files\FME\'
+2026-12-04 13:56:34|   0.0|  0.0|INFORM|Configuration FME : Commencez à libérer de la mémoire lorsque le process dépasse 95.07 GB
+2026-12-04 13:56:34|   0.0|  0.0|INFORM|Configuration FME : Arrêtez de libérer de la mémoire lorsque le process est inférieur à 71.30 GB
+2026-12-04 13:56:34|   0.1|  0.1|INFORM|Création du writer pour le format : .
+2026-12-04 13:56:34|   0.1|  0.0|INFORM|Création du reader pour le format : .
+2026-12-04 13:56:34|   0.1|  0.0|INFORM|MULTI_READER(MULTI_READER) : Échouera avec le premier échec du reader membre
+2026-12-04 13:56:34|   0.1|  0.0|INFORM|Utilisation de Multi Reader avec le mot-clé `MULTI_READER' pour lire plusieurs ensembles de données
+2026-12-04 13:56:34|   0.1|  0.0|INFORM|Utilisation de MultiWriter avec le mot-clé `PRIMARY_DEST' pour sortir les données (ID_ATTRIBUTE est `multi_writer_id')
+2026-12-04 13:56:34|   0.1|  0.0|INFORM|La sortie du Writer sera ordonnée par value of multi_writer_id
+2026-12-04 13:56:34|   0.1|  0.0|INFORM|Vidage du pipeline de l'usine
+2026-12-04 13:56:34|   0.1|  0.0|STATS |Router and Unexpected Input Remover (RoutingFactory): 0 feature(s) d'entrée testée(s), 0 feature(s) de sortie écrite(s) : 0 filtres de fusion correspondants, 0 ont été routés vers la sortie, 0 n'ont pas pu être routés.
+2026-12-04 13:56:34|   0.1|  0.0|STATS |Unwanted Router Input Nuker (TeeFactory): 0 feature(s) d'entrée cloné(s) en 0 feature(s) de sortie
+2026-12-04 13:56:34|   0.1|  0.0|STATS |les-arbres_XLSXR_2 Splitter (TeeFactory): 0 feature(s) d'entrée cloné(s) en 0 feature(s) de sortie
+2026-12-04 13:56:34|   0.1|  0.0|STATS |Données_XLSXR_1 Splitter (TeeFactory): 0 feature(s) d'entrée cloné(s) en 0 feature(s) de sortie
+2026-12-04 13:56:34|   0.1|  0.0|STATS |Restauration de 4 feature(s) à partir du fichier de stockage de features FME `C:\Users\FORMAT~1\AppData\Local\Temp\wb-cache-traitement des données-WfoPop\Main_StringReplacer -1 29 fo 0 OUTPUT  0  2afb1bc5c8742f46e6902e17e03ff4ca2acbdfb8.ffs'
+2026-12-04 13:56:35|   0.3|  0.2|STATS |Destination Feature Type Routing Correlator (RoutingFactory): 220279 feature(s) d'entrée testée(s), 220279 feature(s) de sortie écrite(s) : 0 filtres de fusion correspondants, 220279 ont été routés vers la sortie, 0 n'ont pas pu être routés.
+2026-12-04 13:56:35|   0.3|  0.0|STATS |Final Output Nuker (TeeFactory): 0 feature(s) d'entrée cloné(s) en 0 feature(s) de sortie
+2026-12-04 13:56:35|   0.3|  0.0|INFORM|MULTI_WRITER : multi_writer_id `4' : Début de la sortie des features
+2026-12-04 13:56:35|   0.3|  0.0|INFORM|Création du writer pour le format : Microsoft Excel.
+2026-12-04 13:56:35|   0.3|  0.0|INFORM|Tentative de trouver un plugin DYNAMIC pour le writer nommé `XLSXW'.
+2026-12-04 13:56:35|   0.3|  0.0|INFORM|Configuration FME : Aucun système de coordonnées de destination défini
+2026-12-04 13:56:35|   0.3|  0.0|INFORM|Writer `XLSXW_5' de type `XLSXW' utilisant le mot-clé de définition de groupe `XLSXW_5_DEF'
+2026-12-04 13:56:35|   0.3|  0.0|INFORM|Excel Writer : Utiliser les noms d'attributs comme positions de colonne est réglé sur 'no' pour la feuille 'arbres_paris_clean' dans le jeu de données '\\store-eleves.ensg.eu\nethome\M1GEOM26\AGUEYE\Mini-projet\données harmonisées\arbres_paris_clean.xlsx'
+2026-12-04 13:56:35|   0.3|  0.0|INFORM|XLSXW Writer: Ouverture du jeu de données '\\store-eleves.ensg.eu\nethome\M1GEOM26\AGUEYE\Mini-projet\données harmonisées\arbres_paris_clean.xlsx'...
+2026-12-04 13:56:35|   0.3|  0.0|INFORM|Excel Writer : Lecture du formatage du classeur existant. Le classeur contient 1 polices et 1 formats de cellule
+2026-12-04 13:56:35|   0.3|  0.0|INFORM|Excel Writer : La feuille 'arbres_paris_clean' a le mode d'écriture 'INSERT'
+2026-12-04 13:56:35|   0.3|  0.0|INFORM|Excel Writer : La feuille 'arbres_paris_clean' a les noms de champs de sortie définis sur 'yes'
+2026-12-04 13:56:35|   0.3|  0.0|INFORM|Excel Writer : La feuille 'arbres_paris_clean' commencera à écrire à la ligne '1' et à la colonne 'A' par rapport à son emplacement de départ. Les feuilles ont un emplacement de départ à la ligne 1, colonne 1, les emplacements de départ des plages nommées peuvent être spécifiés
+2026-12-04 13:56:35|   0.3|  0.0|INFORM|Excel Writer : Sortie des noms de champs pour la feuille 'arbres_paris_clean'
+2026-12-04 13:56:35|   0.3|  0.0|INFORM|XLSXW writer: Division des features en vrac en features individuelles
+2026-12-04 13:56:39|   4.2|  3.9|INFORM|MULTI_WRITER : multi_writer_id `4' : Écriture de la feature 100000
+2026-12-04 13:56:39|   4.2|  0.0|INFORM|XLSXW writer: Division des features en vrac en features individuelles
+2026-12-04 13:56:43|   8.2|  4.0|INFORM|MULTI_WRITER : multi_writer_id `4' : Écriture de la feature 200000
+2026-12-04 13:56:43|   8.2|  0.0|INFORM|XLSXW writer: Division des features en vrac en features individuelles
+2026-12-04 13:56:43|   9.0|  0.8|INFORM|MULTI_WRITER : multi_writer_id `4' : Écriture de la feature 220000
+2026-12-04 13:56:43|   9.0|  0.0|INFORM|Excel Writer : Sauvegarde des modifications dans le jeu de données '\\store-eleves.ensg.eu\nethome\M1GEOM26\AGUEYE\Mini-projet\données harmonisées\arbres_paris_clean.xlsx'
+2026-12-04 13:56:43|   9.0|  0.0|INFORM|XLSXW Writer: Fermeture du jeu de données '\\store-eleves.ensg.eu\nethome\M1GEOM26\AGUEYE\Mini-projet\données harmonisées\arbres_paris_clean.xlsx'...
+2026-12-04 13:56:43|   9.0|  0.0|INFORM|Excel Writer : Le classeur contient 1 polices et 1 formats de cellule après l'écriture
+2026-12-04 13:56:59|  23.0| 14.0|INFORM|=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
+2026-12-04 13:56:59|  23.0|  0.0|INFORM|Statistiques de sortie des features pour le writer `XLSXW' utilisant le mot-clé `XLSXW_5' :
+2026-12-04 13:56:59|  23.0|  0.0|STATS |=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
+2026-12-04 13:56:59|  23.0|  0.0|STATS |                          Résumé des Features écrits
+2026-12-04 13:56:59|  23.0|  0.0|STATS |=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
+2026-12-04 13:56:59|  23.0|  0.0|STATS |arbres_paris_clean                                                      220279
+2026-12-04 13:56:59|  23.0|  0.0|STATS |==============================================================================
+2026-12-04 13:56:59|  23.0|  0.0|STATS |Total des Features écrits                                               220279
+2026-12-04 13:56:59|  23.0|  0.0|STATS |=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
+2026-12-04 13:56:59|  23.0|  0.0|INFORM|MULTI_WRITER : multi_writer_id `4' : écriture terminée de 220279 feature(s)
+2026-12-04 13:56:59|  23.0|  0.0|INFORM|^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-12-04 13:56:59|  23.0|  0.0|STATS |=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
+2026-12-04 13:56:59|  23.0|  0.0|STATS |                           Résumé des Features lus
+2026-12-04 13:56:59|  23.0|  0.0|STATS |=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
+2026-12-04 13:56:59|  23.0|  0.0|STATS |==============================================================================
+2026-12-04 13:56:59|  23.0|  0.0|STATS |Total des Features lus                                                       0
+2026-12-04 13:56:59|  23.0|  0.0|STATS |=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
+2026-12-04 13:56:59|  23.0|  0.0|STATS |=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
+2026-12-04 13:56:59|  23.0|  0.0|STATS |                          Résumé des Features écrits
+2026-12-04 13:56:59|  23.0|  0.0|STATS |=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
+2026-12-04 13:56:59|  23.0|  0.0|STATS |arbres_paris_clean                                                      220279
+2026-12-04 13:56:59|  23.0|  0.0|STATS |==============================================================================
+2026-12-04 13:56:59|  23.0|  0.0|STATS |Total des Features écrits                                               220279
+2026-12-04 13:56:59|  23.0|  0.0|STATS |=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
+2026-12-04 13:56:59|  23.0|  0.0|WARN  |-~-~-~-~-~-~-~-~-~-~-~-~-~-~-~-~-~-~-~-~-~-~-~-~-~-~-~-~-~-~-~-~-~-~-~-~-~-~-~-~-
+2026-12-04 13:56:59|  23.0|  0.0|WARN  |-~                                                                             ~-
+2026-12-04 13:56:59|  23.0|  0.0|WARN  |-~Les caches de données ont été enregistrés à chaque étape de la translation.~-
+2026-12-04 13:56:59|  23.0|  0.0|WARN  |-~                 Pour inspecter les features enregistrées,                  ~-
+2026-12-04 13:56:59|  23.0|  0.0|WARN  |-~      cliquez sur les icônes de cache de données à côté des ports.      ~-
+2026-12-04 13:56:59|  23.0|  0.0|WARN  |-~                                                                             ~-
+2026-12-04 13:56:59|  23.0|  0.0|WARN  |-~-~-~-~-~-~-~-~-~-~-~-~-~-~-~-~-~-~-~-~-~-~-~-~-~-~-~-~-~-~-~-~-~-~-~-~-~-~-~-~-
+2026-12-04 13:56:59|  23.0|  0.0|INFORM|La Translation a été RÉUSSIE avec 7 avertissement(s) (220279 feature(s) en sortie)
+2026-12-04 13:56:59|  23.0|  0.0|INFORM|Durée de la session FME : 25 seconds. (CPU : 22.4s utilisateur, 0.6s système)
+2026-12-04 13:56:59|  23.0|  0.0|INFORM|END - ProcessusID: 25668, utilisation maximale du processus memory : 601904 kB, utilisation actuelle du processus memory : 81536 kB
