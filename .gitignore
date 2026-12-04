@@ -1,3 +1,4 @@
+# Général
 .DS_Store
 .AppleDouble
 .LSOverride
@@ -16,3 +17,9 @@ $RECYCLE.BIN/
 .Trash-*
 .fuse_hidden*
 .nfs*
+.vscode/
+
+# Python
+.venv/
+.env
+__pycache__/

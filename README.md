@@ -1,138 +1,363 @@
-RÉPARTITION DES RÔLES ET OBJECTIFS DE L'ÉQUIPE
-----------------------------------------------
+# Mini-projet - Analyse climatique des arbres de Paris
 
-[ALYOUNE - Responsable FME / PostgreSQL / BDD]
-  - Modéliser la base de données relationnelle non spatiale.
-  - Implémenter la BDD sous PostgreSQL.
-  - Construire les flux FME pour nettoyer, harmoniser et préparer les données.
-  - Contrôler l'intégrité des données en base et optimiser les requêtes SQL.
-  --> Encadrer Clark et Arnaud sur FME (session pratique + démo expliquée).
-
-[ARNAUD - Responsable Python / Analyses / Tests] 
-  - Développer le script Python d'importation en BDD via Psycopg2.
-  - Développer les algorithmes de calcul (stockage CO2, robustesse climatique,
-    statistiques par arrondissement/type d'espace) avec NumPy et GeoPandas.
-  - Mettre en place les tests unitaires et de qualité des données avec Pytest.
-  --> Encadrer Alyoune et Clark sur Python (session pratique + démo expliquée).
-
-[CLARK - Responsable Excel / Support / Cartographie / Livrables]
-  - Pré-exploration des fichiers bruts sous Excel.
-  - Assistance à la mise en forme des tableaux de correspondance des espèces.
-  - Prise en main de QGIS : import des exports d'Arnaud <==> cartographique.
-  - Générer les tableaux synthétiques et catégorisations exportés pour QGIS.
-  - Coordination des livrables non-informatiques (trame du rapport, slides,
-    bibliographie).
-
-2. RITUELS AGILES & COMMUNICATION (Discord / WhatsApp / Git)
-------------------------------------------------------------
-Rituels obligatoires :
-  1. Sprint Planning  : 15 min - Discord <==> lancement de chaque sprint.
-  2. Daily Async : Tous les 2 jours (10 minutes visio) <==> "Fait / À faire / Blocage".
-  3. Démos & Transfert de compétences (Obligatoire) :
-     présentation des codes réalisation de chacun à l'équipe pour que
-     les 3 membres maîtrisent 100% du projet le jour du jury.
-
-================================================================================
-         PLANNING D'ORGANISATION & GESTION DE PROJET (LUNDI - VENDREDI)
-================================================================================
-
-=== SPRINT 1 : CADRAGE, NETTOYAGE & BDD (3h30) ===
-
-[Vendredi 4 déc. - 2h00 | Discord] -> MEETING 1 : Kick-off & Sprint Planning 
-* 0h30 : Cadrage, validation des tâches et initialisation des branches Git.
-* 1h30 : Lancement des travaux :
-  - Clark + Alyoune : Liste les anomalies Excel (espèces manquantes, valeurs
-                      nulles). Crée le schéma PostgreSQL + début du workbench
-                      FME de nettoyage.
-  - Arnaud          : Prépare l'environnement Python (venv, psycopg2, numpy,
-                      geopandas, pytest) et le squelette du script d'import.
-
---- (Week-end du 5-6 déc.) ---
-
-[Lundi 7 déc. - 1h30 | Discord] -> Finalisation S1 & MEETING 2
-* 1h00 : Travail technique :
-  - Alyoune : Finalise le nettoyage FME et génère les tables propres.
-  - Arnaud  : Finalise le script Python d'importation en base PostgreSQL.
-  - Clark   : Assiste Alyoune en vérifiant la correspondance des noms d'espèces.
-* 0h30 : MEETING 2 : Revue S1 + Formation FME
-  - DEADLINE S1 : BDD PostgreSQL opérationnelle et push sur Git.
-  - Présentation obligatoire d'Alyoune (15 min) : Explication du flux FME et de
-    la structure PostgreSQL.
+## 1. Présentation
 
 
-=== SPRINT 2 : ANALYSES PYTHON & CARTOGRAPHIE QGIS (4h30) ===
+## 2. Prérequis
 
-[Mardi 8 déc. - 1h30]
-- Arnaud  : Code les calculs de stockage CO2 (total, par espèce, par
-            arrondissement) avec NumPy / Psycopg2.
-- Alyoune : Écrit les vues SQL / requêtes d'agrégation pour soulager Python et
-            vérifie la cohérence des jointures Arboclimat <-> Arbres Paris.
-- Clark   : Prépare le fond de carte Paris (arrondissements/quartiers) sur QGIS
-            et initialise la structure du rapport.
+Les outils suivants doivent être installés avant de commencer le projet :
 
-[Mercredi 9 déc. - 2h00]
-- Arnaud  : Code l'analyse de robustesse climatique (proportion d'essences
-            adaptées/non adaptées par zone et type d'espace) + exports QGIS.
-- Alyoune : Contrôle qualité des résultats statistiques (croisement SQL vs Py).
-- Clark   : Reçoit les exports CSV/GeoJSON, teste l'import QGIS et commence
-            les cartes thématiques (symbolisation CO2 et robustesse).
+- Python 3
+- pip
+- PostgreSQL
+- QGIS
+- Git
 
-[Jeudi 10 déc. - 1h00 | Discord] -> Finalisation S2 & MEETING 3
-* 0h30 : Finalisation :
-  - Clark   : Finalise les cartes thématiques sous QGIS avec l'appui d'Alyoune.
-  - Arnaud  : Finalise et commente tous les scripts Python .
-* 0h30 : MEETING 3 : Revue S2 + Formation Python
-  - DEADLINE S2 : Tous les scripts, exports et cartes QGIS sont terminés.
-  - Présentation obligatoire d'Arnaud (15 min) : Explication ligne par ligne des
-    scripts Python (Psycopg2, NumPy, GeoPandas).
+Visual Studio Code (VS Code) est recommandé comme environnement de développement.
 
+## 3. Git / GitHub
 
-=== SPRINT 3 : TESTS & VÉRIFICATION GLOBALE (2h00) ===
+### 3.1. Cloner le projet
 
-[Vendredi 11 déc. - 2h00 | Discord] -> Recette & MEETING 4 (Freeze du Code)
-* 1h00 : Tests techniques :
-  - Arnaud  : Rédige et exécute la suite de tests Pytest (intégrité des calculs,
-              non-régression, gestion des valeurs nulles).
-  - Alyoune : Test complet de réexécution (FME -> PostgreSQL -> Python).
-  - Clark   : Vérifie la lisibilité des cartes QGIS (légendes, titres, sources).
-* 1h00 : MEETING 4 : Audit Final & Freeze du Code
-  - DEADLINE TECHNIQUE : Plus aucune modification de code après ce point.
-  - Exécution complète du pipeline de A à Z devant toute l'équipe.
-  - Quiz rapide entre membres pour vérifier que chacun sait expliquer FME,
-    PostgreSQL, Python et QGIS.
+Lors de la première utilisation, cloner le dépôt GitHub sur sa machine :
 
+```bash
+git clone https://github.com/nomino0302/MiniProjArbresParis_Arnaud_Clark_Alioune_M1Geom.git
+cd MiniProjArbresParis_Arnaud_Clark_Alioune_M1Geom
+```
 
-=== PHASE FINALE : LIVRABLES & ORAL (2h00) ===
+**Équivalent VS Code :** ouvrir la palette de commandes (`Ctrl+Shift+P` ou `Cmd+Shift+P` sur macOS), sélectionner `Git: Clone` et renseigner l'URL du dépôt.
 
-[Vendredi 11 déc. - 1h00 | Discord] -> Livrables Non-Informatiques
-- Clark + Alyoune + Arnaud :
-  - Assemblage du rapport synthétique (méthodologie, UML, résultats, limites,
-    recommandations urbaines).
-  - Finalisation des slides de présentation et de la bibliographie.
-- DEADLINE LIVRABLES : Vendredi 11 décembre au soir (tout est poussé sur Git).
+### 3.2. Créer une branche
 
---- (Week-end du 12-13 déc.) ---
+Chaque développeur doit travailler sur sa propre branche afin de ne pas modifier directement la branche principale `main`.
 
-[Lundi 14 déc. - 1h00 | Discord] -> entrainement à la Préparation Oral Jury
-- Répartition équilibrée du temps de parole (chacun présente sa partie +
-  montre sa compréhension des autres briques).
-- 2 filages chronométrés + simulation de questions pièges du jury.
+Depuis GitHub :
 
-================================================================================
-                                DIAGRAMME DE GANTT
-================================================================================
-Tâche / Activité            | Resp.  | V04 | L07 | M08 | M09 | J10 | V11 | L14 |
-----------------------------|--------|-----|-----|-----|-----|-----|-----|-----|
-MEETING 1 + Init & Audit    | Tous   | ███ |     |     |     |     |     |     |
-FME, PostgreSQL & Import Py | Tous   |     | ██  |     |     |     |     |     |
-[MEETING 2 : Démo FME/BDD]  | Tous   |     | ◆◆  |     |     |     |     |     |
-Calculs CO2, SQL & Fond SIG | Tous   |     |     | ███ |     |     |     |     |
-Robustesse, Exports & Cartes| Tous   |     |     |     | ███ |     |     |     |
-Finalisation + [MEETING 3]  | Tous   |     |     |     |     | ██◆ |     |     |
-Tests Pytest & Vérif (1h)   | Tous   |     |     |     |     |     | ██  |     |
-[MEETING 4 : Audit & Freeze]| Tous   |     |     |     |     |     | ◆◆  |     |
-Rapport, Slides & Biblio    | Tous   |     |     |     |     |     | ██  |     |
-Préparation Oral Jury (1h)  | Tous   |     |     |     |     |     |     | ◆◆◆ |
-----------------------------|--------|-----|-----|-----|-----|-----|-----|-----|
-Légende : ██ = Travail actif | ◆◆ = Meeting / Deadline majeure (WE exclus)
-================================================================================
+1. Sélectionner la branche `main`.
+2. Ouvrir le menu de sélection des branches.
+3. Créer une nouvelle branche en respectant la nomenclature suivante :
+
+```text
+{nom}/{objet_branche}
+```
+
+Exemples :
+
+- `arnaud/import_postgresql`
+- `alioune/nettoyage_fme`
+- `clark/cartographie_qgis`
+
+### 3.3. Récupérer la branche en local
+
+Récupérer les dernières modifications du dépôt distant :
+
+```bash
+git pull
+```
+
+Se déplacer sur la branche créée précédemment :
+
+```bash
+git switch {nom_branche}
+```
+
+Exemple :
+
+```bash
+git switch arnaud/import_postgresql
+```
+
+Si la branche n'est pas reconnue, exécuter :
+
+```bash
+git fetch origin
+```
+
+Puis relancer la commande `git switch`.
+
+**Équivalent VS Code :**
+
+- Ouvrir l'onglet « Contrôle de code source ».
+- Cliquer sur les trois points, puis sur « Pull ».
+- Si nécessaire, effectuer un « Fetch ».
+- Cliquer sur le nom de la branche en bas à gauche de VS Code.
+- Sélectionner la branche souhaitée.
+
+### 3.4. Effectuer et enregistrer les modifications
+
+Effectuer les modifications nécessaires dans les fichiers du projet.
+
+Vérifier l'état des fichiers :
+
+```bash
+git status
+```
+
+Ajouter toutes les modifications à la zone de préparation (staging) :
+
+```bash
+git add .
+```
+
+Il est également possible d'ajouter un fichier en particulier :
+
+```bash
+git add chemin/du/fichier
+```
+
+Créer un commit pour enregistrer les modifications dans l'historique Git :
+
+```bash
+git commit -m "Description des modifications"
+```
+
+Envoyer les commits vers GitHub :
+
+```bash
+git push
+```
+
+Si aucun lien avec la branche distante n'est encore configuré :
+
+```bash
+git push -u origin {nom_branche}
+```
+
+Il est recommandé de réaliser régulièrement des commits avec des messages courts et explicites.
+
+**Équivalent VS Code :**
+
+- Ouvrir l'onglet « Contrôle de code source ».
+- Consulter les fichiers modifiés.
+- Cliquer sur le bouton `+` à côté d'un fichier pour l'ajouter au staging.
+- Cliquer sur le bouton `+` à côté de « Changes » pour ajouter tous les fichiers.
+- Renseigner un message de commit.
+- Cliquer sur « Commit ».
+- Cliquer sur « Push » ou « Publish Branch » si la branche n'est pas encore publiée.
+
+### 3.5. Créer une Pull Request
+
+Une fois les modifications terminées et envoyées sur GitHub :
+
+1. Se rendre sur le dépôt GitHub.
+2. Sélectionner la branche sur laquelle le travail a été réalisé.
+3. Cliquer sur « Compare & pull request » ou créer une nouvelle Pull Request depuis l'onglet « Pull requests ».
+4. Vérifier que la branche de destination (`base`) est `main` et que la branche source (`compare`) est la branche de travail.
+5. Renseigner un titre et une description des modifications.
+6. Cliquer sur « Create pull request ».
+
+Une Pull Request permet de proposer les modifications d'une branche afin de les vérifier avant leur intégration dans la branche principale.
+
+Cette opération peut également être réalisée depuis VS Code avec l'extension « GitHub Pull Requests ».
+
+### 3.6. Résoudre les conflits
+
+Un conflit peut apparaître lorsque plusieurs développeurs modifient une même partie d'un fichier et que Git ne peut pas fusionner automatiquement leurs modifications.
+
+Les conflits doivent être résolus avant de finaliser le merge.
+
+Ils peuvent être résolus directement depuis GitHub lorsque cela est possible, ou depuis le dépôt local.
+
+Pour intégrer les dernières modifications de `main` dans sa branche de travail :
+
+```bash
+git fetch origin
+git merge origin/main
+```
+
+Corriger manuellement les fichiers en conflit, puis enregistrer les corrections :
+
+```bash
+git add .
+git commit -m "Résolution des conflits"
+git push
+```
+
+**Équivalent VS Code :**
+
+- Effectuer un « Fetch » depuis le contrôle de code source.
+- Ouvrir la palette de commandes.
+- Sélectionner `Git: Merge Branch` puis `origin/main`.
+- Ouvrir les fichiers en conflit.
+- Utiliser l'éditeur de fusion ou les options suivantes :
+  - `Accept Current Change` : conserver la modification locale.
+  - `Accept Incoming Change` : conserver la modification entrante.
+  - `Accept Both Changes` : conserver les deux modifications.
+- Vérifier le résultat final.
+- Ajouter les fichiers au staging, effectuer un commit et un push.
+
+### 3.7. Fusionner la branche (Merge)
+
+Une fois la Pull Request vérifiée et les éventuels conflits résolus :
+
+1. Ouvrir la Pull Request sur GitHub.
+2. Vérifier les modifications.
+3. Cliquer sur « Merge pull request ».
+4. Cliquer sur « Confirm merge ».
+
+Les modifications sont désormais intégrées dans la branche `main`.
+
+La branche de travail peut ensuite être supprimée si elle n'est plus utilisée.
+
+### 3.8. Mettre à jour le dépôt local
+
+Après la fusion, revenir sur la branche principale et récupérer sa dernière version :
+
+```bash
+git switch main
+git pull
+```
+
+**Équivalent VS Code :**
+
+- Cliquer sur le nom de la branche en bas à gauche.
+- Sélectionner `main`.
+- Ouvrir le contrôle de code source.
+- Cliquer sur les trois points, puis sur « Pull ».
+
+### 3.9. Récapitulatif des commandes Git
+
+| Commande | Description |
+|---|---|
+| `git clone` | Cloner un dépôt distant |
+| `git status` | Consulter l'état des modifications |
+| `git branch` | Lister les branches locales |
+| `git fetch` | Récupérer les informations du dépôt distant sans les intégrer |
+| `git pull` | Récupérer et intégrer les modifications distantes |
+| `git switch` | Changer de branche |
+| `git add` | Préparer les modifications pour un commit |
+| `git commit` | Enregistrer les modifications dans l'historique local |
+| `git push` | Envoyer les commits vers le dépôt distant |
+| `git merge` | Fusionner deux branches |
+| `git log` | Consulter l'historique des commits |
+
+## 4. Mettre en place l'environnement Python
+
+### 4.1. Se déplacer dans le dossier du projet Python
+
+Avant d'exécuter les commandes suivantes, se déplacer dans le dossier contenant le projet Python et son fichier `requirements.txt`.
+
+```bash
+cd chemin/du/projet_python
+```
+
+### 4.2. Créer un environnement virtuel
+
+Un environnement virtuel permet d'isoler les dépendances Python d'un projet afin de ne pas modifier l'environnement Python global de la machine.
+
+**Windows :**
+
+```powershell
+python -m venv .venv
+```
+
+**macOS / Linux :**
+
+```bash
+python3 -m venv .venv
+```
+
+### 4.3. Activer l'environnement virtuel
+
+**Windows (PowerShell) :**
+
+```powershell
+.\.venv\Scripts\Activate.ps1
+```
+
+**Windows (CMD) :**
+
+```cmd
+.venv\Scripts\activate.bat
+```
+
+**macOS / Linux :**
+
+```bash
+source .venv/bin/activate
+```
+
+Une fois l'environnement activé, le préfixe `(.venv)` devrait apparaître dans le terminal.
+
+Dans VS Code, sélectionner également l'interpréteur Python de l'environnement virtuel depuis la palette de commandes avec `Python: Select Interpreter`.
+
+### 4.4. Installer les dépendances
+
+Mettre à jour pip :
+
+```bash
+python -m pip install --upgrade pip
+```
+
+Installer les bibliothèques nécessaires au projet :
+
+```bash
+python -m pip install -r requirements.txt
+```
+
+Le fichier `requirements.txt` contient les dépendances nécessaires au fonctionnement du projet Python.
+
+### 4.5. Configurer les variables d'environnement
+
+Créer une copie du fichier `.env.example` en la nommant `.env`.
+
+**Windows (PowerShell) :**
+
+```powershell
+Copy-Item .env.example .env
+```
+
+**Windows (CMD) :**
+
+```cmd
+copy .env.example .env
+```
+
+**macOS / Linux :**
+
+```bash
+cp .env.example .env
+```
+
+Ouvrir le fichier `.env` et renseigner les variables nécessaires au fonctionnement du projet.
+
+Le fichier `.env.example` sert de modèle de configuration partagé entre les développeurs.
+
+Le fichier `.env` contient les valeurs propres à chaque utilisateur, notamment les éventuels identifiants et mots de passe.
+
+### 4.6. Ajouter une nouvelle dépendance
+
+Pour installer une nouvelle bibliothèque :
+
+```bash
+python -m pip install nom_bibliotheque
+```
+
+Mettre ensuite à jour le fichier `requirements.txt` :
+
+```bash
+python -m pip freeze > requirements.txt
+```
+
+Les modifications du fichier `requirements.txt` doivent être envoyées sur GitHub afin que les autres développeurs puissent installer les nouvelles dépendances.
+
+### 4.7. Exécuter les tests
+
+Si le projet utilise Pytest :
+
+```bash
+python -m pytest
+```
+
+### 4.8. Désactiver l'environnement virtuel
+
+```bash
+deactivate
+```
+
+## Crédits
+
+- Arnaud MIRALLES
+- Alioune GUEYE
+- Clark DATURA
