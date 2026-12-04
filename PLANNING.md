@@ -136,3 +136,12 @@ Préparation Oral Jury (1h)  | Tous   |     |     |     |     |     |     | ◆�
 ----------------------------|--------|-----|-----|-----|-----|-----|-----|-----|
 Légende : ██ = Travail actif | ◆◆ = Meeting / Deadline majeure (WE exclus)
 ================================================================================
+
+
+
+================================================================================
+                              Avancée du projet
+================================================================================
+
+Jour 1 : l'ensemble de tache d'Alyoune on été réaliser. 
+	--> clark : Contrôler l'intégrité des données en base et optimiser les requêtes SQl (via PyTest) 
