@@ -143,5 +143,11 @@ Légende : ██ = Travail actif | ◆◆ = Meeting / Deadline majeure (WE excl
                               Avancée du projet
 ================================================================================
 
-Jour 1 : l'ensemble de tache d'Alyoune on été réaliser. 
+Jour 04/12 : l'ensemble de tache d'Alyoune on été réaliser. 
+
+(arbre = concaténation [genre + espèce] ==> taxon {clef de jointure + clef primaire} )
+(utliser les table clean pour faire le Test)
+
 	--> clark : Contrôler l'intégrité des données en base et optimiser les requêtes SQl (via PyTest) 
+  --> Arnaud : Script d'importation fait un  script Python utilisant psycopg2/Panda pour charger automatiquement les données nettoyées dans PostgreSQL
+             : Calculs de séquestration carbone avex avec NumPy/psycopg2 les algorithmes calculant le stockage total de $CO_2$ de Paris, par espèce et par arrondissement.
