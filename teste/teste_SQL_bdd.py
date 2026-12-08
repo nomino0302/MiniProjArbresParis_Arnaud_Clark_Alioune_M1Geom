@@ -2,7 +2,7 @@ import time
 import psycopg2
 import pytest
 
-# config bddd 
+# config bdde
 DB_CONFIG = {
     "host": "localhost",
     "port": 5432,
