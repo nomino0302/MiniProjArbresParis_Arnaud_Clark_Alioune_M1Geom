@@ -35,6 +35,7 @@ COLONNES_ARBRES = [
     "variete_ou_cultivar",
     "adresse",
     "arrondissement",
+    "c_ar",
     "circonference_en_cm",
     "hauteur_en_m",
     "geopoint_2d",
@@ -70,9 +71,9 @@ def ajouter_donnees(nom_table, colonnes, dataframe):
 
     except Exception:
         # Annule l'import de cette table en cas d'erreur
+        print("Erreur lors de l'execution PostgreSQL")
         if curseur is not None:
             curseur.execute("ROLLBACK;")
-        raise
     finally:
         if curseur is not None:
             curseur.close()

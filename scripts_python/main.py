@@ -2,6 +2,7 @@
 
 from creation_bdd import creer_tables
 from ajout_donnees_bdd import ajouter_essences, ajouter_arbres
+from analyse_donnees import creer_vues
 
 
 def main():
@@ -16,6 +17,11 @@ def main():
     print("Préparation et import des arbres de Paris...")
     ajouter_arbres()
     print("Import des arbres terminé")
+
+    print("Création du bilan projet...")
+    if not creer_vues():
+        return
+    print("Création du bilan projet terminé")
 
     print("Fini !")
 
