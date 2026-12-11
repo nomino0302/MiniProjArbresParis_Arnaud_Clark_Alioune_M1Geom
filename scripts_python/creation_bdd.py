@@ -47,6 +47,7 @@ def creer_tables():
                 variete_ou_cultivar TEXT,
                 adresse TEXT,
                 arrondissement TEXT,
+                c_ar INTEGER CHECK (c_ar BETWEEN 1 AND 20),
                 circonference_en_cm NUMERIC,
                 hauteur_en_m NUMERIC,
                 geopoint_2d TEXT,
@@ -62,9 +63,11 @@ def creer_tables():
 
     except Exception:
         # Si on a une erreur, on rollback (on revient avant la transaction)
-        curseur.execute("ROLLBACK;")
-        raise
+        print("Erreur lors de l'execution PostgreSQL")
+        if curseur is not None:
+            curseur.execute("ROLLBACK;")
     finally:
         # Dans tous les cas, on ferme le curseur et la connexion
-        curseur.close()
+        if curseur is not None:
+            curseur.close()
         connexion_bdd_en_cours.close()

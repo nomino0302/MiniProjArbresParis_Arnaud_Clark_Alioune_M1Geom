@@ -39,12 +39,13 @@ def inventaire_arbres():
     limites = gpd.read_file(os.path.join(dossier, "arrondissements.geojson"))
     limites = limites.to_crs(points.crs)
 
-    # Conserve les points à l'intérieur d'un arrondissement
+    # Arbres dans Paris intra-muros + leurs arrondissement
     dans_paris = gpd.sjoin(
-        points, limites[["geometry"]], how="inner", predicate="intersects"
+        points, limites[["c_ar", "geometry"]], how="inner", predicate="intersects"
     )
 
-    # On supprime les points duppliqués (ceux qui sont sur 2 limites en même temps)
+    # Cas arbres sur des limites d'arrondissements
+    dans_paris = dans_paris.sort_values("c_ar")
     dans_paris = dans_paris.drop_duplicates(subset="id_base")
 
     # On retrouve un DataFrame pandas classique pour l'import en base
