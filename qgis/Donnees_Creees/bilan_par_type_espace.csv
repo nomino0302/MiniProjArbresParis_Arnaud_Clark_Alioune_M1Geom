@@ -1,0 +1,11 @@
+"domanialite","nb_arbres","nb_arbres_avec_note_carbone","taux_couverture_carbone","score_carbone_total","note_carbone_moyenne","nb_arbres_adaptes","nb_arbres_non_adaptes","nb_arbres_non_evalues","pct_arbres_adaptes_parmi_evalues","nb_essences_evaluees","pct_essences_adaptees_parmi_evaluees"
+"alignement",108921,86138,79.08,268276,3.11,11096,68407,29418,13.96,46,36.96
+"cimetiere",7463,5114,68.52,10098,1.97,2559,2283,2621,52.85,41,31.71
+"dac",119,57,47.90,127,2.23,18,34,67,34.62,16,31.25
+"dasco",8689,4731,54.45,12272,2.59,1109,3407,4173,24.56,45,35.56
+"dases",28,12,42.86,32,2.67,2,10,16,16.67,6,33.33
+"dfpe",1584,695,43.88,1563,2.25,260,409,915,38.86,37,29.73
+"djs",4267,2112,49.50,4494,2.13,682,1236,2349,35.56,45,37.78
+"jardin",57120,33335,58.36,66912,2.01,11336,20357,25427,35.77,49,38.78
+"manquant",1,1,100.00,1,1.00,0,1,0,0.00,1,0.00
+"peripherique",5912,3473,58.74,8532,2.46,1195,2125,2592,35.99,42,38.10
