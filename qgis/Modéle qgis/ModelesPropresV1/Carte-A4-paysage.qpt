@@ -1,0 +1,1373 @@
+<Layout units="mm" printResolution="300" worldFileMap="" name="Modèle cartographique – A4 paysage">
+ <Snapper tolerance="5" snapToGuides="1" snapToItems="1" snapToGrid="0"/>
+ <Grid offsetUnits="mm" resolution="10" offsetX="0" resUnits="mm" offsetY="0"/>
+ <PageCollection>
+  <symbol is_animated="0" type="fill" clip_to_extent="1" force_rhr="0" name="" frame_rate="10" alpha="1">
+   <data_defined_properties>
+    <Option type="Map">
+     <Option value="" type="QString" name="name"/>
+     <Option name="properties"/>
+     <Option value="collection" type="QString" name="type"/>
+    </Option>
+   </data_defined_properties>
+   <layer enabled="1" pass="0" class="SimpleFill" locked="0" id="{4d16d30c-5962-487e-9164-a40b8c37a63f}">
+    <Option type="Map">
+     <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale"/>
+     <Option value="255,255,255,255,rgb:1,1,1,1" type="QString" name="color"/>
+     <Option value="miter" type="QString" name="joinstyle"/>
+     <Option value="0,0" type="QString" name="offset"/>
+     <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale"/>
+     <Option value="MM" type="QString" name="offset_unit"/>
+     <Option value="35,35,35,255,rgb:0.1372549,0.1372549,0.1372549,1" type="QString" name="outline_color"/>
+     <Option value="no" type="QString" name="outline_style"/>
+     <Option value="0.26" type="QString" name="outline_width"/>
+     <Option value="MM" type="QString" name="outline_width_unit"/>
+     <Option value="solid" type="QString" name="style"/>
+    </Option>
+    <data_defined_properties>
+     <Option type="Map">
+      <Option value="" type="QString" name="name"/>
+      <Option name="properties"/>
+      <Option value="collection" type="QString" name="type"/>
+     </Option>
+    </data_defined_properties>
+   </layer>
+  </symbol>
+  <LayoutItem id="" frame="false" templateUuid="{acda9571-0c5f-4e63-910f-35867c0613da}" type="65638" groupUuid="" referencePoint="0" excludeFromExports="0" zValue="0" frameJoinStyle="miter" blendMode="0" positionOnPage="0,0,mm" outlineWidthM="0.3,mm" itemRotation="0" uuid="{acda9571-0c5f-4e63-910f-35867c0613da}" opacity="1" position="0,0,mm" visibility="1" background="true" positionLock="false" size="297,210,mm">
+   <FrameColor blue="0" red="0" green="0" alpha="255"/>
+   <BackgroundColor blue="255" red="255" green="255" alpha="255"/>
+   <LayoutObject>
+    <dataDefinedProperties>
+     <Option type="Map">
+      <Option value="" type="QString" name="name"/>
+      <Option name="properties"/>
+      <Option value="collection" type="QString" name="type"/>
+     </Option>
+    </dataDefinedProperties>
+    <customproperties>
+     <Option/>
+    </customproperties>
+   </LayoutObject>
+   <symbol is_animated="0" type="fill" clip_to_extent="1" force_rhr="0" name="" frame_rate="10" alpha="1">
+    <data_defined_properties>
+     <Option type="Map">
+      <Option value="" type="QString" name="name"/>
+      <Option name="properties"/>
+      <Option value="collection" type="QString" name="type"/>
+     </Option>
+    </data_defined_properties>
+    <layer enabled="1" pass="0" class="SimpleFill" locked="0" id="{698bcceb-04ad-413b-8f19-a2c8871b939a}">
+     <Option type="Map">
+      <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale"/>
+      <Option value="255,255,255,255,rgb:1,1,1,1" type="QString" name="color"/>
+      <Option value="miter" type="QString" name="joinstyle"/>
+      <Option value="0,0" type="QString" name="offset"/>
+      <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale"/>
+      <Option value="MM" type="QString" name="offset_unit"/>
+      <Option value="35,35,35,255,rgb:0.1372549,0.1372549,0.1372549,1" type="QString" name="outline_color"/>
+      <Option value="no" type="QString" name="outline_style"/>
+      <Option value="0.26" type="QString" name="outline_width"/>
+      <Option value="MM" type="QString" name="outline_width_unit"/>
+      <Option value="solid" type="QString" name="style"/>
+     </Option>
+     <data_defined_properties>
+      <Option type="Map">
+       <Option value="" type="QString" name="name"/>
+       <Option name="properties"/>
+       <Option value="collection" type="QString" name="type"/>
+      </Option>
+     </data_defined_properties>
+    </layer>
+   </symbol>
+  </LayoutItem>
+  <GuideCollection visible="1"/>
+ </PageCollection>
+ <LayoutItem labelText="{{ Auteur }}  ·  {{ Date }}  ·  {{ Système de coordonnées }}" halign="1" id="Métadonnées" frame="false" templateUuid="{0b474f0f-1534-4392-89ae-4de9f3141b28}" htmlState="0" type="65641" groupUuid="" referencePoint="0" excludeFromExports="0" zValue="5" frameJoinStyle="miter" blendMode="0" marginX="0" positionOnPage="5,204,mm" marginY="0" outlineWidthM="0.3,mm" itemRotation="0" uuid="{0b474f0f-1534-4392-89ae-4de9f3141b28}" opacity="1" position="5,204,mm" visibility="1" background="false" valign="128" positionLock="false" size="254,5,mm">
+  <FrameColor blue="0" red="0" green="0" alpha="255"/>
+  <BackgroundColor blue="255" red="255" green="255" alpha="255"/>
+  <LayoutObject>
+   <dataDefinedProperties>
+    <Option type="Map">
+     <Option value="" type="QString" name="name"/>
+     <Option name="properties"/>
+     <Option value="collection" type="QString" name="type"/>
+    </Option>
+   </dataDefinedProperties>
+   <customproperties>
+    <Option/>
+   </customproperties>
+  </LayoutObject>
+  <text-style fontSize="7" tabStopDistanceUnit="Percentage" fontSizeUnit="Point" fontWeight="50" forcedBold="0" fontWordSpacing="0" textColor="38,59,56,255,rgb:0.1490196,0.2313725,0.2196078,1" previewBkgrdColor="255,255,255,255,rgb:1,1,1,1" tabStopDistance="6" multilineHeight="1" tabStopDistanceMapUnitScale="3x:0,0,0,0,0,0" fontSizeMapUnitScale="3x:0,0,0,0,0,0" multilineHeightUnit="Percentage" forcedItalic="0" textOpacity="1" blendMode="0" fontItalic="0" fontUnderline="0" fontStrikeout="0" textOrientation="horizontal" fontFamily="Arial" allowHtml="0" capitalization="0" fontKerning="1" fontLetterSpacing="0" namedStyle="">
+   <families/>
+   <text-buffer bufferDraw="0" bufferOpacity="1" bufferBlendMode="0" bufferSizeUnits="MM" bufferColor="255,255,255,255,rgb:1,1,1,1" bufferJoinStyle="128" bufferNoFill="1" bufferSizeMapUnitScale="3x:0,0,0,0,0,0" bufferSize="1"/>
+   <text-mask maskType="0" maskEnabled="0" maskSize="1.5" maskSize2="1.5" maskSizeUnits="MM" maskJoinStyle="128" maskedSymbolLayers="" maskOpacity="1" maskSizeMapUnitScale="3x:0,0,0,0,0,0"/>
+   <background shapeOffsetUnit="MM" shapeRadiiMapUnitScale="3x:0,0,0,0,0,0" shapeJoinStyle="64" shapeOffsetMapUnitScale="3x:0,0,0,0,0,0" shapeOffsetX="0" shapeRadiiX="0" shapeOffsetY="0" shapeRadiiY="0" shapeRadiiUnit="MM" shapeSizeType="0" shapeSizeUnit="MM" shapeBorderWidthUnit="MM" shapeType="0" shapeBorderWidth="0" shapeBlendMode="0" shapeFillColor="255,255,255,255,rgb:1,1,1,1" shapeOpacity="1" shapeSizeMapUnitScale="3x:0,0,0,0,0,0" shapeRotationType="0" shapeBorderColor="128,128,128,255,rgb:0.5019608,0.5019608,0.5019608,1" shapeSizeX="0" shapeRotation="0" shapeSVGFile="" shapeSizeY="0" shapeBorderWidthMapUnitScale="3x:0,0,0,0,0,0" shapeDraw="0">
+    <symbol is_animated="0" type="fill" clip_to_extent="1" force_rhr="0" name="fillSymbol" frame_rate="10" alpha="1">
+     <data_defined_properties>
+      <Option type="Map">
+       <Option value="" type="QString" name="name"/>
+       <Option name="properties"/>
+       <Option value="collection" type="QString" name="type"/>
+      </Option>
+     </data_defined_properties>
+     <layer enabled="1" pass="0" class="SimpleFill" locked="0" id="">
+      <Option type="Map">
+       <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale"/>
+       <Option value="255,255,255,255,rgb:1,1,1,1" type="QString" name="color"/>
+       <Option value="bevel" type="QString" name="joinstyle"/>
+       <Option value="0,0" type="QString" name="offset"/>
+       <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale"/>
+       <Option value="MM" type="QString" name="offset_unit"/>
+       <Option value="128,128,128,255,rgb:0.5019608,0.5019608,0.5019608,1" type="QString" name="outline_color"/>
+       <Option value="no" type="QString" name="outline_style"/>
+       <Option value="0" type="QString" name="outline_width"/>
+       <Option value="MM" type="QString" name="outline_width_unit"/>
+       <Option value="solid" type="QString" name="style"/>
+      </Option>
+      <data_defined_properties>
+       <Option type="Map">
+        <Option value="" type="QString" name="name"/>
+        <Option name="properties"/>
+        <Option value="collection" type="QString" name="type"/>
+       </Option>
+      </data_defined_properties>
+     </layer>
+    </symbol>
+   </background>
+   <shadow shadowColor="0,0,0,255,rgb:0,0,0,1" shadowOffsetMapUnitScale="3x:0,0,0,0,0,0" shadowOffsetDist="1" shadowBlendMode="6" shadowScale="100" shadowRadius="1.5" shadowRadiusUnit="MM" shadowOpacity="0.69999999999999996" shadowOffsetUnit="MM" shadowOffsetGlobal="1" shadowRadiusMapUnitScale="3x:0,0,0,0,0,0" shadowOffsetAngle="135" shadowDraw="0" shadowUnder="0" shadowRadiusAlphaOnly="0"/>
+   <dd_properties>
+    <Option type="Map">
+     <Option value="" type="QString" name="name"/>
+     <Option name="properties"/>
+     <Option value="collection" type="QString" name="type"/>
+    </Option>
+   </dd_properties>
+  </text-style>
+ </LayoutItem>
+ <LayoutItem labelText="{{ Sources }}" halign="1" id="Sources" frame="false" templateUuid="{ee74057d-076a-41e4-9870-41a7124df6e5}" htmlState="0" type="65641" groupUuid="" referencePoint="0" excludeFromExports="0" zValue="5" frameJoinStyle="miter" blendMode="0" marginX="0" positionOnPage="5,199,mm" marginY="0" outlineWidthM="0.3,mm" itemRotation="0" uuid="{ee74057d-076a-41e4-9870-41a7124df6e5}" opacity="1" position="5,199,mm" visibility="1" background="false" valign="128" positionLock="false" size="254,5,mm">
+  <FrameColor blue="0" red="0" green="0" alpha="255"/>
+  <BackgroundColor blue="255" red="255" green="255" alpha="255"/>
+  <LayoutObject>
+   <dataDefinedProperties>
+    <Option type="Map">
+     <Option value="" type="QString" name="name"/>
+     <Option name="properties"/>
+     <Option value="collection" type="QString" name="type"/>
+    </Option>
+   </dataDefinedProperties>
+   <customproperties>
+    <Option/>
+   </customproperties>
+  </LayoutObject>
+  <text-style fontSize="7" tabStopDistanceUnit="Percentage" fontSizeUnit="Point" fontWeight="50" forcedBold="0" fontWordSpacing="0" textColor="38,59,56,255,rgb:0.1490196,0.2313725,0.2196078,1" previewBkgrdColor="255,255,255,255,rgb:1,1,1,1" tabStopDistance="6" multilineHeight="1" tabStopDistanceMapUnitScale="3x:0,0,0,0,0,0" fontSizeMapUnitScale="3x:0,0,0,0,0,0" multilineHeightUnit="Percentage" forcedItalic="0" textOpacity="1" blendMode="0" fontItalic="0" fontUnderline="0" fontStrikeout="0" textOrientation="horizontal" fontFamily="Arial" allowHtml="0" capitalization="0" fontKerning="1" fontLetterSpacing="0" namedStyle="">
+   <families/>
+   <text-buffer bufferDraw="0" bufferOpacity="1" bufferBlendMode="0" bufferSizeUnits="MM" bufferColor="255,255,255,255,rgb:1,1,1,1" bufferJoinStyle="128" bufferNoFill="1" bufferSizeMapUnitScale="3x:0,0,0,0,0,0" bufferSize="1"/>
+   <text-mask maskType="0" maskEnabled="0" maskSize="1.5" maskSize2="1.5" maskSizeUnits="MM" maskJoinStyle="128" maskedSymbolLayers="" maskOpacity="1" maskSizeMapUnitScale="3x:0,0,0,0,0,0"/>
+   <background shapeOffsetUnit="MM" shapeRadiiMapUnitScale="3x:0,0,0,0,0,0" shapeJoinStyle="64" shapeOffsetMapUnitScale="3x:0,0,0,0,0,0" shapeOffsetX="0" shapeRadiiX="0" shapeOffsetY="0" shapeRadiiY="0" shapeRadiiUnit="MM" shapeSizeType="0" shapeSizeUnit="MM" shapeBorderWidthUnit="MM" shapeType="0" shapeBorderWidth="0" shapeBlendMode="0" shapeFillColor="255,255,255,255,rgb:1,1,1,1" shapeOpacity="1" shapeSizeMapUnitScale="3x:0,0,0,0,0,0" shapeRotationType="0" shapeBorderColor="128,128,128,255,rgb:0.5019608,0.5019608,0.5019608,1" shapeSizeX="0" shapeRotation="0" shapeSVGFile="" shapeSizeY="0" shapeBorderWidthMapUnitScale="3x:0,0,0,0,0,0" shapeDraw="0">
+    <symbol is_animated="0" type="fill" clip_to_extent="1" force_rhr="0" name="fillSymbol" frame_rate="10" alpha="1">
+     <data_defined_properties>
+      <Option type="Map">
+       <Option value="" type="QString" name="name"/>
+       <Option name="properties"/>
+       <Option value="collection" type="QString" name="type"/>
+      </Option>
+     </data_defined_properties>
+     <layer enabled="1" pass="0" class="SimpleFill" locked="0" id="">
+      <Option type="Map">
+       <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale"/>
+       <Option value="255,255,255,255,rgb:1,1,1,1" type="QString" name="color"/>
+       <Option value="bevel" type="QString" name="joinstyle"/>
+       <Option value="0,0" type="QString" name="offset"/>
+       <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale"/>
+       <Option value="MM" type="QString" name="offset_unit"/>
+       <Option value="128,128,128,255,rgb:0.5019608,0.5019608,0.5019608,1" type="QString" name="outline_color"/>
+       <Option value="no" type="QString" name="outline_style"/>
+       <Option value="0" type="QString" name="outline_width"/>
+       <Option value="MM" type="QString" name="outline_width_unit"/>
+       <Option value="solid" type="QString" name="style"/>
+      </Option>
+      <data_defined_properties>
+       <Option type="Map">
+        <Option value="" type="QString" name="name"/>
+        <Option name="properties"/>
+        <Option value="collection" type="QString" name="type"/>
+       </Option>
+      </data_defined_properties>
+     </layer>
+    </symbol>
+   </background>
+   <shadow shadowColor="0,0,0,255,rgb:0,0,0,1" shadowOffsetMapUnitScale="3x:0,0,0,0,0,0" shadowOffsetDist="1" shadowBlendMode="6" shadowScale="100" shadowRadius="1.5" shadowRadiusUnit="MM" shadowOpacity="0.69999999999999996" shadowOffsetUnit="MM" shadowOffsetGlobal="1" shadowRadiusMapUnitScale="3x:0,0,0,0,0,0" shadowOffsetAngle="135" shadowDraw="0" shadowUnder="0" shadowRadiusAlphaOnly="0"/>
+   <dd_properties>
+    <Option type="Map">
+     <Option value="" type="QString" name="name"/>
+     <Option name="properties"/>
+     <Option value="collection" type="QString" name="type"/>
+    </Option>
+   </dd_properties>
+  </text-style>
+ </LayoutItem>
+ <LayoutItem labelText="{{ TITRE DE LA CARTE }}" halign="4" id="Titre" frame="false" templateUuid="{b58672bc-8482-42bc-87a3-b9456df1f393}" htmlState="0" type="65641" groupUuid="" referencePoint="0" excludeFromExports="0" zValue="5" frameJoinStyle="miter" blendMode="0" marginX="0" positionOnPage="5,2,mm" marginY="0" outlineWidthM="0.3,mm" itemRotation="0" uuid="{b58672bc-8482-42bc-87a3-b9456df1f393}" opacity="1" position="5,2,mm" visibility="1" background="false" valign="128" positionLock="false" size="287,9,mm">
+  <FrameColor blue="0" red="0" green="0" alpha="255"/>
+  <BackgroundColor blue="255" red="255" green="255" alpha="255"/>
+  <LayoutObject>
+   <dataDefinedProperties>
+    <Option type="Map">
+     <Option value="" type="QString" name="name"/>
+     <Option name="properties"/>
+     <Option value="collection" type="QString" name="type"/>
+    </Option>
+   </dataDefinedProperties>
+   <customproperties>
+    <Option/>
+   </customproperties>
+  </LayoutObject>
+  <text-style fontSize="18" tabStopDistanceUnit="Percentage" fontSizeUnit="Point" fontWeight="75" forcedBold="0" fontWordSpacing="0" textColor="38,59,56,255,rgb:0.1490196,0.2313725,0.2196078,1" previewBkgrdColor="255,255,255,255,rgb:1,1,1,1" tabStopDistance="6" multilineHeight="1" tabStopDistanceMapUnitScale="3x:0,0,0,0,0,0" fontSizeMapUnitScale="3x:0,0,0,0,0,0" multilineHeightUnit="Percentage" forcedItalic="0" textOpacity="1" blendMode="0" fontItalic="0" fontUnderline="0" fontStrikeout="0" textOrientation="horizontal" fontFamily="Arial" allowHtml="0" capitalization="0" fontKerning="1" fontLetterSpacing="0" namedStyle="">
+   <families/>
+   <text-buffer bufferDraw="0" bufferOpacity="1" bufferBlendMode="0" bufferSizeUnits="MM" bufferColor="255,255,255,255,rgb:1,1,1,1" bufferJoinStyle="128" bufferNoFill="1" bufferSizeMapUnitScale="3x:0,0,0,0,0,0" bufferSize="1"/>
+   <text-mask maskType="0" maskEnabled="0" maskSize="1.5" maskSize2="1.5" maskSizeUnits="MM" maskJoinStyle="128" maskedSymbolLayers="" maskOpacity="1" maskSizeMapUnitScale="3x:0,0,0,0,0,0"/>
+   <background shapeOffsetUnit="MM" shapeRadiiMapUnitScale="3x:0,0,0,0,0,0" shapeJoinStyle="64" shapeOffsetMapUnitScale="3x:0,0,0,0,0,0" shapeOffsetX="0" shapeRadiiX="0" shapeOffsetY="0" shapeRadiiY="0" shapeRadiiUnit="MM" shapeSizeType="0" shapeSizeUnit="MM" shapeBorderWidthUnit="MM" shapeType="0" shapeBorderWidth="0" shapeBlendMode="0" shapeFillColor="255,255,255,255,rgb:1,1,1,1" shapeOpacity="1" shapeSizeMapUnitScale="3x:0,0,0,0,0,0" shapeRotationType="0" shapeBorderColor="128,128,128,255,rgb:0.5019608,0.5019608,0.5019608,1" shapeSizeX="0" shapeRotation="0" shapeSVGFile="" shapeSizeY="0" shapeBorderWidthMapUnitScale="3x:0,0,0,0,0,0" shapeDraw="0">
+    <symbol is_animated="0" type="fill" clip_to_extent="1" force_rhr="0" name="fillSymbol" frame_rate="10" alpha="1">
+     <data_defined_properties>
+      <Option type="Map">
+       <Option value="" type="QString" name="name"/>
+       <Option name="properties"/>
+       <Option value="collection" type="QString" name="type"/>
+      </Option>
+     </data_defined_properties>
+     <layer enabled="1" pass="0" class="SimpleFill" locked="0" id="">
+      <Option type="Map">
+       <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale"/>
+       <Option value="255,255,255,255,rgb:1,1,1,1" type="QString" name="color"/>
+       <Option value="bevel" type="QString" name="joinstyle"/>
+       <Option value="0,0" type="QString" name="offset"/>
+       <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale"/>
+       <Option value="MM" type="QString" name="offset_unit"/>
+       <Option value="128,128,128,255,rgb:0.5019608,0.5019608,0.5019608,1" type="QString" name="outline_color"/>
+       <Option value="no" type="QString" name="outline_style"/>
+       <Option value="0" type="QString" name="outline_width"/>
+       <Option value="MM" type="QString" name="outline_width_unit"/>
+       <Option value="solid" type="QString" name="style"/>
+      </Option>
+      <data_defined_properties>
+       <Option type="Map">
+        <Option value="" type="QString" name="name"/>
+        <Option name="properties"/>
+        <Option value="collection" type="QString" name="type"/>
+       </Option>
+      </data_defined_properties>
+     </layer>
+    </symbol>
+   </background>
+   <shadow shadowColor="0,0,0,255,rgb:0,0,0,1" shadowOffsetMapUnitScale="3x:0,0,0,0,0,0" shadowOffsetDist="1" shadowBlendMode="6" shadowScale="100" shadowRadius="1.5" shadowRadiusUnit="MM" shadowOpacity="0.69999999999999996" shadowOffsetUnit="MM" shadowOffsetGlobal="1" shadowRadiusMapUnitScale="3x:0,0,0,0,0,0" shadowOffsetAngle="135" shadowDraw="0" shadowUnder="0" shadowRadiusAlphaOnly="0"/>
+   <dd_properties>
+    <Option type="Map">
+     <Option value="" type="QString" name="name"/>
+     <Option name="properties"/>
+     <Option value="collection" type="QString" name="type"/>
+    </Option>
+   </dd_properties>
+  </text-style>
+ </LayoutItem>
+ <LayoutItem labelText="{{ Sous-titre }}" halign="4" id="Sous-titre" frame="false" templateUuid="{dbbfa421-d160-4498-b4db-90ae1733b240}" htmlState="0" type="65641" groupUuid="" referencePoint="0" excludeFromExports="0" zValue="5" frameJoinStyle="miter" blendMode="0" marginX="0" positionOnPage="5,11,mm" marginY="0" outlineWidthM="0.3,mm" itemRotation="0" uuid="{dbbfa421-d160-4498-b4db-90ae1733b240}" opacity="1" position="5,11,mm" visibility="1" background="false" valign="128" positionLock="false" size="287,5,mm">
+  <FrameColor blue="0" red="0" green="0" alpha="255"/>
+  <BackgroundColor blue="255" red="255" green="255" alpha="255"/>
+  <LayoutObject>
+   <dataDefinedProperties>
+    <Option type="Map">
+     <Option value="" type="QString" name="name"/>
+     <Option name="properties"/>
+     <Option value="collection" type="QString" name="type"/>
+    </Option>
+   </dataDefinedProperties>
+   <customproperties>
+    <Option/>
+   </customproperties>
+  </LayoutObject>
+  <text-style fontSize="8" tabStopDistanceUnit="Percentage" fontSizeUnit="Point" fontWeight="50" forcedBold="0" fontWordSpacing="0" textColor="38,59,56,255,rgb:0.1490196,0.2313725,0.2196078,1" previewBkgrdColor="255,255,255,255,rgb:1,1,1,1" tabStopDistance="6" multilineHeight="1" tabStopDistanceMapUnitScale="3x:0,0,0,0,0,0" fontSizeMapUnitScale="3x:0,0,0,0,0,0" multilineHeightUnit="Percentage" forcedItalic="0" textOpacity="1" blendMode="0" fontItalic="0" fontUnderline="0" fontStrikeout="0" textOrientation="horizontal" fontFamily="Arial" allowHtml="0" capitalization="0" fontKerning="1" fontLetterSpacing="0" namedStyle="">
+   <families/>
+   <text-buffer bufferDraw="0" bufferOpacity="1" bufferBlendMode="0" bufferSizeUnits="MM" bufferColor="255,255,255,255,rgb:1,1,1,1" bufferJoinStyle="128" bufferNoFill="1" bufferSizeMapUnitScale="3x:0,0,0,0,0,0" bufferSize="1"/>
+   <text-mask maskType="0" maskEnabled="0" maskSize="1.5" maskSize2="1.5" maskSizeUnits="MM" maskJoinStyle="128" maskedSymbolLayers="" maskOpacity="1" maskSizeMapUnitScale="3x:0,0,0,0,0,0"/>
+   <background shapeOffsetUnit="MM" shapeRadiiMapUnitScale="3x:0,0,0,0,0,0" shapeJoinStyle="64" shapeOffsetMapUnitScale="3x:0,0,0,0,0,0" shapeOffsetX="0" shapeRadiiX="0" shapeOffsetY="0" shapeRadiiY="0" shapeRadiiUnit="MM" shapeSizeType="0" shapeSizeUnit="MM" shapeBorderWidthUnit="MM" shapeType="0" shapeBorderWidth="0" shapeBlendMode="0" shapeFillColor="255,255,255,255,rgb:1,1,1,1" shapeOpacity="1" shapeSizeMapUnitScale="3x:0,0,0,0,0,0" shapeRotationType="0" shapeBorderColor="128,128,128,255,rgb:0.5019608,0.5019608,0.5019608,1" shapeSizeX="0" shapeRotation="0" shapeSVGFile="" shapeSizeY="0" shapeBorderWidthMapUnitScale="3x:0,0,0,0,0,0" shapeDraw="0">
+    <symbol is_animated="0" type="fill" clip_to_extent="1" force_rhr="0" name="fillSymbol" frame_rate="10" alpha="1">
+     <data_defined_properties>
+      <Option type="Map">
+       <Option value="" type="QString" name="name"/>
+       <Option name="properties"/>
+       <Option value="collection" type="QString" name="type"/>
+      </Option>
+     </data_defined_properties>
+     <layer enabled="1" pass="0" class="SimpleFill" locked="0" id="">
+      <Option type="Map">
+       <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale"/>
+       <Option value="255,255,255,255,rgb:1,1,1,1" type="QString" name="color"/>
+       <Option value="bevel" type="QString" name="joinstyle"/>
+       <Option value="0,0" type="QString" name="offset"/>
+       <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale"/>
+       <Option value="MM" type="QString" name="offset_unit"/>
+       <Option value="128,128,128,255,rgb:0.5019608,0.5019608,0.5019608,1" type="QString" name="outline_color"/>
+       <Option value="no" type="QString" name="outline_style"/>
+       <Option value="0" type="QString" name="outline_width"/>
+       <Option value="MM" type="QString" name="outline_width_unit"/>
+       <Option value="solid" type="QString" name="style"/>
+      </Option>
+      <data_defined_properties>
+       <Option type="Map">
+        <Option value="" type="QString" name="name"/>
+        <Option name="properties"/>
+        <Option value="collection" type="QString" name="type"/>
+       </Option>
+      </data_defined_properties>
+     </layer>
+    </symbol>
+   </background>
+   <shadow shadowColor="0,0,0,255,rgb:0,0,0,1" shadowOffsetMapUnitScale="3x:0,0,0,0,0,0" shadowOffsetDist="1" shadowBlendMode="6" shadowScale="100" shadowRadius="1.5" shadowRadiusUnit="MM" shadowOpacity="0.69999999999999996" shadowOffsetUnit="MM" shadowOffsetGlobal="1" shadowRadiusMapUnitScale="3x:0,0,0,0,0,0" shadowOffsetAngle="135" shadowDraw="0" shadowUnder="0" shadowRadiusAlphaOnly="0"/>
+   <dd_properties>
+    <Option type="Map">
+     <Option value="" type="QString" name="name"/>
+     <Option name="properties"/>
+     <Option value="collection" type="QString" name="type"/>
+    </Option>
+   </dd_properties>
+  </text-style>
+ </LayoutItem>
+ <LayoutItem labelText="Informations supplémentaires" halign="1" id="Titre informations" frame="false" templateUuid="{8d50b1a5-8f07-42f2-bb62-978798bbe5ba}" htmlState="0" type="65641" groupUuid="" referencePoint="0" excludeFromExports="0" zValue="5" frameJoinStyle="miter" blendMode="0" marginX="0" positionOnPage="8,174,mm" marginY="0" outlineWidthM="0.3,mm" itemRotation="0" uuid="{8d50b1a5-8f07-42f2-bb62-978798bbe5ba}" opacity="1" position="8,174,mm" visibility="1" background="false" valign="128" positionLock="false" size="70,6,mm">
+  <FrameColor blue="0" red="0" green="0" alpha="255"/>
+  <BackgroundColor blue="255" red="255" green="255" alpha="255"/>
+  <LayoutObject>
+   <dataDefinedProperties>
+    <Option type="Map">
+     <Option value="" type="QString" name="name"/>
+     <Option name="properties"/>
+     <Option value="collection" type="QString" name="type"/>
+    </Option>
+   </dataDefinedProperties>
+   <customproperties>
+    <Option/>
+   </customproperties>
+  </LayoutObject>
+  <text-style fontSize="9" tabStopDistanceUnit="Percentage" fontSizeUnit="Point" fontWeight="75" forcedBold="0" fontWordSpacing="0" textColor="38,59,56,255,rgb:0.1490196,0.2313725,0.2196078,1" previewBkgrdColor="255,255,255,255,rgb:1,1,1,1" tabStopDistance="6" multilineHeight="1" tabStopDistanceMapUnitScale="3x:0,0,0,0,0,0" fontSizeMapUnitScale="3x:0,0,0,0,0,0" multilineHeightUnit="Percentage" forcedItalic="0" textOpacity="1" blendMode="0" fontItalic="0" fontUnderline="0" fontStrikeout="0" textOrientation="horizontal" fontFamily="Arial" allowHtml="0" capitalization="0" fontKerning="1" fontLetterSpacing="0" namedStyle="">
+   <families/>
+   <text-buffer bufferDraw="0" bufferOpacity="1" bufferBlendMode="0" bufferSizeUnits="MM" bufferColor="255,255,255,255,rgb:1,1,1,1" bufferJoinStyle="128" bufferNoFill="1" bufferSizeMapUnitScale="3x:0,0,0,0,0,0" bufferSize="1"/>
+   <text-mask maskType="0" maskEnabled="0" maskSize="1.5" maskSize2="1.5" maskSizeUnits="MM" maskJoinStyle="128" maskedSymbolLayers="" maskOpacity="1" maskSizeMapUnitScale="3x:0,0,0,0,0,0"/>
+   <background shapeOffsetUnit="MM" shapeRadiiMapUnitScale="3x:0,0,0,0,0,0" shapeJoinStyle="64" shapeOffsetMapUnitScale="3x:0,0,0,0,0,0" shapeOffsetX="0" shapeRadiiX="0" shapeOffsetY="0" shapeRadiiY="0" shapeRadiiUnit="MM" shapeSizeType="0" shapeSizeUnit="MM" shapeBorderWidthUnit="MM" shapeType="0" shapeBorderWidth="0" shapeBlendMode="0" shapeFillColor="255,255,255,255,rgb:1,1,1,1" shapeOpacity="1" shapeSizeMapUnitScale="3x:0,0,0,0,0,0" shapeRotationType="0" shapeBorderColor="128,128,128,255,rgb:0.5019608,0.5019608,0.5019608,1" shapeSizeX="0" shapeRotation="0" shapeSVGFile="" shapeSizeY="0" shapeBorderWidthMapUnitScale="3x:0,0,0,0,0,0" shapeDraw="0">
+    <symbol is_animated="0" type="fill" clip_to_extent="1" force_rhr="0" name="fillSymbol" frame_rate="10" alpha="1">
+     <data_defined_properties>
+      <Option type="Map">
+       <Option value="" type="QString" name="name"/>
+       <Option name="properties"/>
+       <Option value="collection" type="QString" name="type"/>
+      </Option>
+     </data_defined_properties>
+     <layer enabled="1" pass="0" class="SimpleFill" locked="0" id="">
+      <Option type="Map">
+       <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale"/>
+       <Option value="255,255,255,255,rgb:1,1,1,1" type="QString" name="color"/>
+       <Option value="bevel" type="QString" name="joinstyle"/>
+       <Option value="0,0" type="QString" name="offset"/>
+       <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale"/>
+       <Option value="MM" type="QString" name="offset_unit"/>
+       <Option value="128,128,128,255,rgb:0.5019608,0.5019608,0.5019608,1" type="QString" name="outline_color"/>
+       <Option value="no" type="QString" name="outline_style"/>
+       <Option value="0" type="QString" name="outline_width"/>
+       <Option value="MM" type="QString" name="outline_width_unit"/>
+       <Option value="solid" type="QString" name="style"/>
+      </Option>
+      <data_defined_properties>
+       <Option type="Map">
+        <Option value="" type="QString" name="name"/>
+        <Option name="properties"/>
+        <Option value="collection" type="QString" name="type"/>
+       </Option>
+      </data_defined_properties>
+     </layer>
+    </symbol>
+   </background>
+   <shadow shadowColor="0,0,0,255,rgb:0,0,0,1" shadowOffsetMapUnitScale="3x:0,0,0,0,0,0" shadowOffsetDist="1" shadowBlendMode="6" shadowScale="100" shadowRadius="1.5" shadowRadiusUnit="MM" shadowOpacity="0.69999999999999996" shadowOffsetUnit="MM" shadowOffsetGlobal="1" shadowRadiusMapUnitScale="3x:0,0,0,0,0,0" shadowOffsetAngle="135" shadowDraw="0" shadowUnder="0" shadowRadiusAlphaOnly="0"/>
+   <dd_properties>
+    <Option type="Map">
+     <Option value="" type="QString" name="name"/>
+     <Option name="properties"/>
+     <Option value="collection" type="QString" name="type"/>
+    </Option>
+   </dd_properties>
+  </text-style>
+ </LayoutItem>
+ <LayoutItem labelText="{{ Informations complémentaires }}" halign="1" id="Informations supplémentaires" frame="false" templateUuid="{1bc5f77b-9c7f-45ed-9b3b-df9eac298e51}" htmlState="0" type="65641" groupUuid="" referencePoint="0" excludeFromExports="0" zValue="5" frameJoinStyle="miter" blendMode="0" marginX="0" positionOnPage="8,181,mm" marginY="0" outlineWidthM="0.3,mm" itemRotation="0" uuid="{1bc5f77b-9c7f-45ed-9b3b-df9eac298e51}" opacity="1" position="8,181,mm" visibility="1" background="false" valign="128" positionLock="false" size="70,10,mm">
+  <FrameColor blue="0" red="0" green="0" alpha="255"/>
+  <BackgroundColor blue="255" red="255" green="255" alpha="255"/>
+  <LayoutObject>
+   <dataDefinedProperties>
+    <Option type="Map">
+     <Option value="" type="QString" name="name"/>
+     <Option name="properties"/>
+     <Option value="collection" type="QString" name="type"/>
+    </Option>
+   </dataDefinedProperties>
+   <customproperties>
+    <Option/>
+   </customproperties>
+  </LayoutObject>
+  <text-style fontSize="8" tabStopDistanceUnit="Percentage" fontSizeUnit="Point" fontWeight="50" forcedBold="0" fontWordSpacing="0" textColor="38,59,56,255,rgb:0.1490196,0.2313725,0.2196078,1" previewBkgrdColor="255,255,255,255,rgb:1,1,1,1" tabStopDistance="6" multilineHeight="1" tabStopDistanceMapUnitScale="3x:0,0,0,0,0,0" fontSizeMapUnitScale="3x:0,0,0,0,0,0" multilineHeightUnit="Percentage" forcedItalic="0" textOpacity="1" blendMode="0" fontItalic="0" fontUnderline="0" fontStrikeout="0" textOrientation="horizontal" fontFamily="Arial" allowHtml="0" capitalization="0" fontKerning="1" fontLetterSpacing="0" namedStyle="">
+   <families/>
+   <text-buffer bufferDraw="0" bufferOpacity="1" bufferBlendMode="0" bufferSizeUnits="MM" bufferColor="255,255,255,255,rgb:1,1,1,1" bufferJoinStyle="128" bufferNoFill="1" bufferSizeMapUnitScale="3x:0,0,0,0,0,0" bufferSize="1"/>
+   <text-mask maskType="0" maskEnabled="0" maskSize="1.5" maskSize2="1.5" maskSizeUnits="MM" maskJoinStyle="128" maskedSymbolLayers="" maskOpacity="1" maskSizeMapUnitScale="3x:0,0,0,0,0,0"/>
+   <background shapeOffsetUnit="MM" shapeRadiiMapUnitScale="3x:0,0,0,0,0,0" shapeJoinStyle="64" shapeOffsetMapUnitScale="3x:0,0,0,0,0,0" shapeOffsetX="0" shapeRadiiX="0" shapeOffsetY="0" shapeRadiiY="0" shapeRadiiUnit="MM" shapeSizeType="0" shapeSizeUnit="MM" shapeBorderWidthUnit="MM" shapeType="0" shapeBorderWidth="0" shapeBlendMode="0" shapeFillColor="255,255,255,255,rgb:1,1,1,1" shapeOpacity="1" shapeSizeMapUnitScale="3x:0,0,0,0,0,0" shapeRotationType="0" shapeBorderColor="128,128,128,255,rgb:0.5019608,0.5019608,0.5019608,1" shapeSizeX="0" shapeRotation="0" shapeSVGFile="" shapeSizeY="0" shapeBorderWidthMapUnitScale="3x:0,0,0,0,0,0" shapeDraw="0">
+    <symbol is_animated="0" type="fill" clip_to_extent="1" force_rhr="0" name="fillSymbol" frame_rate="10" alpha="1">
+     <data_defined_properties>
+      <Option type="Map">
+       <Option value="" type="QString" name="name"/>
+       <Option name="properties"/>
+       <Option value="collection" type="QString" name="type"/>
+      </Option>
+     </data_defined_properties>
+     <layer enabled="1" pass="0" class="SimpleFill" locked="0" id="">
+      <Option type="Map">
+       <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale"/>
+       <Option value="255,255,255,255,rgb:1,1,1,1" type="QString" name="color"/>
+       <Option value="bevel" type="QString" name="joinstyle"/>
+       <Option value="0,0" type="QString" name="offset"/>
+       <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale"/>
+       <Option value="MM" type="QString" name="offset_unit"/>
+       <Option value="128,128,128,255,rgb:0.5019608,0.5019608,0.5019608,1" type="QString" name="outline_color"/>
+       <Option value="no" type="QString" name="outline_style"/>
+       <Option value="0" type="QString" name="outline_width"/>
+       <Option value="MM" type="QString" name="outline_width_unit"/>
+       <Option value="solid" type="QString" name="style"/>
+      </Option>
+      <data_defined_properties>
+       <Option type="Map">
+        <Option value="" type="QString" name="name"/>
+        <Option name="properties"/>
+        <Option value="collection" type="QString" name="type"/>
+       </Option>
+      </data_defined_properties>
+     </layer>
+    </symbol>
+   </background>
+   <shadow shadowColor="0,0,0,255,rgb:0,0,0,1" shadowOffsetMapUnitScale="3x:0,0,0,0,0,0" shadowOffsetDist="1" shadowBlendMode="6" shadowScale="100" shadowRadius="1.5" shadowRadiusUnit="MM" shadowOpacity="0.69999999999999996" shadowOffsetUnit="MM" shadowOffsetGlobal="1" shadowRadiusMapUnitScale="3x:0,0,0,0,0,0" shadowOffsetAngle="135" shadowDraw="0" shadowUnder="0" shadowRadiusAlphaOnly="0"/>
+   <dd_properties>
+    <Option type="Map">
+     <Option value="" type="QString" name="name"/>
+     <Option name="properties"/>
+     <Option value="collection" type="QString" name="type"/>
+    </Option>
+   </dd_properties>
+  </text-style>
+ </LayoutItem>
+ <LayoutItem svgBorderWidth="0.2" resizeMode="0" file="base64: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" id="Flèche nord" northMode="0" frame="false" templateUuid="{da1a89d3-0636-4298-ae8a-94ffcf5867be}" pictureHeight="11" svgBorderColor="0,0,0,255,rgb:0,0,0,1" type="65640" groupUuid="" referencePoint="0" northOffset="0" mode="2" excludeFromExports="0" mapUuid="{1064bb07-e0de-4474-aa41-1bf90d98591c}" zValue="5" anchorPoint="0" frameJoinStyle="miter" blendMode="0" svgFillColor="255,255,255,255,rgb:1,1,1,1" pictureRotation="0" positionOnPage="20,24,mm" outlineWidthM="0.3,mm" itemRotation="0" uuid="{da1a89d3-0636-4298-ae8a-94ffcf5867be}" pictureWidth="7.33333" opacity="1" position="20,24,mm" visibility="1" background="false" positionLock="false" size="8,9,mm">
+  <FrameColor blue="0" red="0" green="0" alpha="255"/>
+  <BackgroundColor blue="255" red="255" green="255" alpha="255"/>
+  <LayoutObject>
+   <dataDefinedProperties>
+    <Option type="Map">
+     <Option value="" type="QString" name="name"/>
+     <Option name="properties"/>
+     <Option value="collection" type="QString" name="type"/>
+    </Option>
+   </dataDefinedProperties>
+   <customproperties>
+    <Option/>
+   </customproperties>
+  </LayoutObject>
+ </LayoutItem>
+ <LayoutItem type="65646" segmentMillimeters="15.7589" id="Échelle carte principale" uuid="{9981c16d-c5e5-42f3-98c7-9032a7816be0}" itemRotation="0" height="1.5" segmentSizeMode="0" frameJoinStyle="miter" maxBarWidth="150" method="HorizontalAverage" numSubdivisions="1" alignment="0" style="Single Box" templateUuid="{9981c16d-c5e5-42f3-98c7-9032a7816be0}" opacity="1" mapUuid="{1064bb07-e0de-4474-aa41-1bf90d98591c}" boxContentSpace="1" groupUuid="" size="36,9.4,mm" blendMode="0" numSegmentsLeft="0" numUnitsPerSegment="2" unitLabel="km" positionLock="false" frame="false" unitType="km" subdivisionsHeight="1.5" numMapUnitsPerScaleBarUnit="1" zValue="5" outlineWidth="0.3" numSegments="2" lineCapStyle="square" labelHorizontalPlacement="0" visibility="1" positionOnPage="6,36,mm" labelVerticalPlacement="0" referencePoint="0" lineJoinStyle="miter" excludeFromExports="0" minBarWidth="50" position="6,36,mm" background="false" labelBarSpace="3" outlineWidthM="0.3,mm">
+  <FrameColor blue="0" red="0" green="0" alpha="255"/>
+  <BackgroundColor blue="255" red="255" green="255" alpha="255"/>
+  <LayoutObject>
+   <dataDefinedProperties>
+    <Option type="Map">
+     <Option value="" type="QString" name="name"/>
+     <Option name="properties"/>
+     <Option value="collection" type="QString" name="type"/>
+    </Option>
+   </dataDefinedProperties>
+   <customproperties>
+    <Option/>
+   </customproperties>
+  </LayoutObject>
+  <text-style fontSize="7" tabStopDistanceUnit="Percentage" fontSizeUnit="Point" fontWeight="50" forcedBold="0" fontWordSpacing="0" textColor="0,0,0,255,rgb:0,0,0,1" previewBkgrdColor="255,255,255,255,rgb:1,1,1,1" tabStopDistance="6" multilineHeight="1" tabStopDistanceMapUnitScale="3x:0,0,0,0,0,0" fontSizeMapUnitScale="3x:0,0,0,0,0,0" multilineHeightUnit="Percentage" forcedItalic="0" textOpacity="1" blendMode="0" fontItalic="0" fontUnderline="0" fontStrikeout="0" textOrientation="horizontal" fontFamily="Arial" allowHtml="0" capitalization="0" fontKerning="1" fontLetterSpacing="0" namedStyle="">
+   <families/>
+   <text-buffer bufferDraw="0" bufferOpacity="1" bufferBlendMode="0" bufferSizeUnits="MM" bufferColor="255,255,255,255,rgb:1,1,1,1" bufferJoinStyle="128" bufferNoFill="1" bufferSizeMapUnitScale="3x:0,0,0,0,0,0" bufferSize="1"/>
+   <text-mask maskType="0" maskEnabled="0" maskSize="1.5" maskSize2="1.5" maskSizeUnits="MM" maskJoinStyle="128" maskedSymbolLayers="" maskOpacity="1" maskSizeMapUnitScale="3x:0,0,0,0,0,0"/>
+   <background shapeOffsetUnit="MM" shapeRadiiMapUnitScale="3x:0,0,0,0,0,0" shapeJoinStyle="64" shapeOffsetMapUnitScale="3x:0,0,0,0,0,0" shapeOffsetX="0" shapeRadiiX="0" shapeOffsetY="0" shapeRadiiY="0" shapeRadiiUnit="MM" shapeSizeType="0" shapeSizeUnit="MM" shapeBorderWidthUnit="MM" shapeType="0" shapeBorderWidth="0" shapeBlendMode="0" shapeFillColor="255,255,255,255,rgb:1,1,1,1" shapeOpacity="1" shapeSizeMapUnitScale="3x:0,0,0,0,0,0" shapeRotationType="0" shapeBorderColor="128,128,128,255,rgb:0.5019608,0.5019608,0.5019608,1" shapeSizeX="0" shapeRotation="0" shapeSVGFile="" shapeSizeY="0" shapeBorderWidthMapUnitScale="3x:0,0,0,0,0,0" shapeDraw="0">
+    <symbol is_animated="0" type="fill" clip_to_extent="1" force_rhr="0" name="fillSymbol" frame_rate="10" alpha="1">
+     <data_defined_properties>
+      <Option type="Map">
+       <Option value="" type="QString" name="name"/>
+       <Option name="properties"/>
+       <Option value="collection" type="QString" name="type"/>
+      </Option>
+     </data_defined_properties>
+     <layer enabled="1" pass="0" class="SimpleFill" locked="0" id="">
+      <Option type="Map">
+       <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale"/>
+       <Option value="255,255,255,255,rgb:1,1,1,1" type="QString" name="color"/>
+       <Option value="bevel" type="QString" name="joinstyle"/>
+       <Option value="0,0" type="QString" name="offset"/>
+       <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale"/>
+       <Option value="MM" type="QString" name="offset_unit"/>
+       <Option value="128,128,128,255,rgb:0.5019608,0.5019608,0.5019608,1" type="QString" name="outline_color"/>
+       <Option value="no" type="QString" name="outline_style"/>
+       <Option value="0" type="QString" name="outline_width"/>
+       <Option value="MM" type="QString" name="outline_width_unit"/>
+       <Option value="solid" type="QString" name="style"/>
+      </Option>
+      <data_defined_properties>
+       <Option type="Map">
+        <Option value="" type="QString" name="name"/>
+        <Option name="properties"/>
+        <Option value="collection" type="QString" name="type"/>
+       </Option>
+      </data_defined_properties>
+     </layer>
+    </symbol>
+   </background>
+   <shadow shadowColor="0,0,0,255,rgb:0,0,0,1" shadowOffsetMapUnitScale="3x:0,0,0,0,0,0" shadowOffsetDist="1" shadowBlendMode="6" shadowScale="100" shadowRadius="1.5" shadowRadiusUnit="MM" shadowOpacity="0.69999999999999996" shadowOffsetUnit="MM" shadowOffsetGlobal="1" shadowRadiusMapUnitScale="3x:0,0,0,0,0,0" shadowOffsetAngle="135" shadowDraw="0" shadowUnder="0" shadowRadiusAlphaOnly="0"/>
+   <dd_properties>
+    <Option type="Map">
+     <Option value="" type="QString" name="name"/>
+     <Option name="properties"/>
+     <Option value="collection" type="QString" name="type"/>
+    </Option>
+   </dd_properties>
+  </text-style>
+  <strokeColor blue="0" red="0" green="0" alpha="255"/>
+  <numericFormat id="basic">
+   <Option type="Map">
+    <Option type="invalid" name="decimal_separator"/>
+    <Option value="6" type="int" name="decimals"/>
+    <Option value="0" type="int" name="rounding_type"/>
+    <Option value="false" type="bool" name="show_plus"/>
+    <Option value="true" type="bool" name="show_thousand_separator"/>
+    <Option value="false" type="bool" name="show_trailing_zeros"/>
+    <Option type="invalid" name="thousand_separator"/>
+   </Option>
+  </numericFormat>
+  <fillColor blue="0" red="0" green="0" alpha="255"/>
+  <fillColor2 blue="255" red="255" green="255" alpha="255"/>
+  <lineSymbol>
+   <symbol is_animated="0" type="line" clip_to_extent="1" force_rhr="0" name="" frame_rate="10" alpha="1">
+    <data_defined_properties>
+     <Option type="Map">
+      <Option value="" type="QString" name="name"/>
+      <Option name="properties"/>
+      <Option value="collection" type="QString" name="type"/>
+     </Option>
+    </data_defined_properties>
+    <layer enabled="1" pass="0" class="SimpleLine" locked="0" id="{54ca2eb0-a963-44f0-8318-b30225019a79}">
+     <Option type="Map">
+      <Option value="0" type="QString" name="align_dash_pattern"/>
+      <Option value="square" type="QString" name="capstyle"/>
+      <Option value="5;2" type="QString" name="customdash"/>
+      <Option value="3x:0,0,0,0,0,0" type="QString" name="customdash_map_unit_scale"/>
+      <Option value="MM" type="QString" name="customdash_unit"/>
+      <Option value="0" type="QString" name="dash_pattern_offset"/>
+      <Option value="3x:0,0,0,0,0,0" type="QString" name="dash_pattern_offset_map_unit_scale"/>
+      <Option value="MM" type="QString" name="dash_pattern_offset_unit"/>
+      <Option value="0" type="QString" name="draw_inside_polygon"/>
+      <Option value="miter" type="QString" name="joinstyle"/>
+      <Option value="0,0,0,255,rgb:0,0,0,1" type="QString" name="line_color"/>
+      <Option value="solid" type="QString" name="line_style"/>
+      <Option value="0.3" type="QString" name="line_width"/>
+      <Option value="MM" type="QString" name="line_width_unit"/>
+      <Option value="0" type="QString" name="offset"/>
+      <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale"/>
+      <Option value="MM" type="QString" name="offset_unit"/>
+      <Option value="0" type="QString" name="ring_filter"/>
+      <Option value="0" type="QString" name="trim_distance_end"/>
+      <Option value="3x:0,0,0,0,0,0" type="QString" name="trim_distance_end_map_unit_scale"/>
+      <Option value="MM" type="QString" name="trim_distance_end_unit"/>
+      <Option value="0" type="QString" name="trim_distance_start"/>
+      <Option value="3x:0,0,0,0,0,0" type="QString" name="trim_distance_start_map_unit_scale"/>
+      <Option value="MM" type="QString" name="trim_distance_start_unit"/>
+      <Option value="0" type="QString" name="tweak_dash_pattern_on_corners"/>
+      <Option value="0" type="QString" name="use_custom_dash"/>
+      <Option value="3x:0,0,0,0,0,0" type="QString" name="width_map_unit_scale"/>
+     </Option>
+     <data_defined_properties>
+      <Option type="Map">
+       <Option value="" type="QString" name="name"/>
+       <Option name="properties"/>
+       <Option value="collection" type="QString" name="type"/>
+      </Option>
+     </data_defined_properties>
+    </layer>
+   </symbol>
+  </lineSymbol>
+  <divisionLineSymbol>
+   <symbol is_animated="0" type="line" clip_to_extent="1" force_rhr="0" name="" frame_rate="10" alpha="1">
+    <data_defined_properties>
+     <Option type="Map">
+      <Option value="" type="QString" name="name"/>
+      <Option name="properties"/>
+      <Option value="collection" type="QString" name="type"/>
+     </Option>
+    </data_defined_properties>
+    <layer enabled="1" pass="0" class="SimpleLine" locked="0" id="{54ca2eb0-a963-44f0-8318-b30225019a79}">
+     <Option type="Map">
+      <Option value="0" type="QString" name="align_dash_pattern"/>
+      <Option value="square" type="QString" name="capstyle"/>
+      <Option value="5;2" type="QString" name="customdash"/>
+      <Option value="3x:0,0,0,0,0,0" type="QString" name="customdash_map_unit_scale"/>
+      <Option value="MM" type="QString" name="customdash_unit"/>
+      <Option value="0" type="QString" name="dash_pattern_offset"/>
+      <Option value="3x:0,0,0,0,0,0" type="QString" name="dash_pattern_offset_map_unit_scale"/>
+      <Option value="MM" type="QString" name="dash_pattern_offset_unit"/>
+      <Option value="0" type="QString" name="draw_inside_polygon"/>
+      <Option value="miter" type="QString" name="joinstyle"/>
+      <Option value="0,0,0,255,rgb:0,0,0,1" type="QString" name="line_color"/>
+      <Option value="solid" type="QString" name="line_style"/>
+      <Option value="0.3" type="QString" name="line_width"/>
+      <Option value="MM" type="QString" name="line_width_unit"/>
+      <Option value="0" type="QString" name="offset"/>
+      <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale"/>
+      <Option value="MM" type="QString" name="offset_unit"/>
+      <Option value="0" type="QString" name="ring_filter"/>
+      <Option value="0" type="QString" name="trim_distance_end"/>
+      <Option value="3x:0,0,0,0,0,0" type="QString" name="trim_distance_end_map_unit_scale"/>
+      <Option value="MM" type="QString" name="trim_distance_end_unit"/>
+      <Option value="0" type="QString" name="trim_distance_start"/>
+      <Option value="3x:0,0,0,0,0,0" type="QString" name="trim_distance_start_map_unit_scale"/>
+      <Option value="MM" type="QString" name="trim_distance_start_unit"/>
+      <Option value="0" type="QString" name="tweak_dash_pattern_on_corners"/>
+      <Option value="0" type="QString" name="use_custom_dash"/>
+      <Option value="3x:0,0,0,0,0,0" type="QString" name="width_map_unit_scale"/>
+     </Option>
+     <data_defined_properties>
+      <Option type="Map">
+       <Option value="" type="QString" name="name"/>
+       <Option name="properties"/>
+       <Option value="collection" type="QString" name="type"/>
+      </Option>
+     </data_defined_properties>
+    </layer>
+   </symbol>
+  </divisionLineSymbol>
+  <subdivisionLineSymbol>
+   <symbol is_animated="0" type="line" clip_to_extent="1" force_rhr="0" name="" frame_rate="10" alpha="1">
+    <data_defined_properties>
+     <Option type="Map">
+      <Option value="" type="QString" name="name"/>
+      <Option name="properties"/>
+      <Option value="collection" type="QString" name="type"/>
+     </Option>
+    </data_defined_properties>
+    <layer enabled="1" pass="0" class="SimpleLine" locked="0" id="{54ca2eb0-a963-44f0-8318-b30225019a79}">
+     <Option type="Map">
+      <Option value="0" type="QString" name="align_dash_pattern"/>
+      <Option value="square" type="QString" name="capstyle"/>
+      <Option value="5;2" type="QString" name="customdash"/>
+      <Option value="3x:0,0,0,0,0,0" type="QString" name="customdash_map_unit_scale"/>
+      <Option value="MM" type="QString" name="customdash_unit"/>
+      <Option value="0" type="QString" name="dash_pattern_offset"/>
+      <Option value="3x:0,0,0,0,0,0" type="QString" name="dash_pattern_offset_map_unit_scale"/>
+      <Option value="MM" type="QString" name="dash_pattern_offset_unit"/>
+      <Option value="0" type="QString" name="draw_inside_polygon"/>
+      <Option value="miter" type="QString" name="joinstyle"/>
+      <Option value="0,0,0,255,rgb:0,0,0,1" type="QString" name="line_color"/>
+      <Option value="solid" type="QString" name="line_style"/>
+      <Option value="0.3" type="QString" name="line_width"/>
+      <Option value="MM" type="QString" name="line_width_unit"/>
+      <Option value="0" type="QString" name="offset"/>
+      <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale"/>
+      <Option value="MM" type="QString" name="offset_unit"/>
+      <Option value="0" type="QString" name="ring_filter"/>
+      <Option value="0" type="QString" name="trim_distance_end"/>
+      <Option value="3x:0,0,0,0,0,0" type="QString" name="trim_distance_end_map_unit_scale"/>
+      <Option value="MM" type="QString" name="trim_distance_end_unit"/>
+      <Option value="0" type="QString" name="trim_distance_start"/>
+      <Option value="3x:0,0,0,0,0,0" type="QString" name="trim_distance_start_map_unit_scale"/>
+      <Option value="MM" type="QString" name="trim_distance_start_unit"/>
+      <Option value="0" type="QString" name="tweak_dash_pattern_on_corners"/>
+      <Option value="0" type="QString" name="use_custom_dash"/>
+      <Option value="3x:0,0,0,0,0,0" type="QString" name="width_map_unit_scale"/>
+     </Option>
+     <data_defined_properties>
+      <Option type="Map">
+       <Option value="" type="QString" name="name"/>
+       <Option name="properties"/>
+       <Option value="collection" type="QString" name="type"/>
+      </Option>
+     </data_defined_properties>
+    </layer>
+   </symbol>
+  </subdivisionLineSymbol>
+  <fillSymbol1>
+   <symbol is_animated="0" type="fill" clip_to_extent="1" force_rhr="0" name="" frame_rate="10" alpha="1">
+    <data_defined_properties>
+     <Option type="Map">
+      <Option value="" type="QString" name="name"/>
+      <Option name="properties"/>
+      <Option value="collection" type="QString" name="type"/>
+     </Option>
+    </data_defined_properties>
+    <layer enabled="1" pass="0" class="SimpleFill" locked="0" id="{81735023-36d4-4258-af9a-e1ca55b46476}">
+     <Option type="Map">
+      <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale"/>
+      <Option value="0,0,0,255,rgb:0,0,0,1" type="QString" name="color"/>
+      <Option value="bevel" type="QString" name="joinstyle"/>
+      <Option value="0,0" type="QString" name="offset"/>
+      <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale"/>
+      <Option value="MM" type="QString" name="offset_unit"/>
+      <Option value="35,35,35,255,rgb:0.1372549,0.1372549,0.1372549,1" type="QString" name="outline_color"/>
+      <Option value="no" type="QString" name="outline_style"/>
+      <Option value="0.26" type="QString" name="outline_width"/>
+      <Option value="MM" type="QString" name="outline_width_unit"/>
+      <Option value="solid" type="QString" name="style"/>
+     </Option>
+     <data_defined_properties>
+      <Option type="Map">
+       <Option value="" type="QString" name="name"/>
+       <Option name="properties"/>
+       <Option value="collection" type="QString" name="type"/>
+      </Option>
+     </data_defined_properties>
+    </layer>
+   </symbol>
+  </fillSymbol1>
+  <fillSymbol2>
+   <symbol is_animated="0" type="fill" clip_to_extent="1" force_rhr="0" name="" frame_rate="10" alpha="1">
+    <data_defined_properties>
+     <Option type="Map">
+      <Option value="" type="QString" name="name"/>
+      <Option name="properties"/>
+      <Option value="collection" type="QString" name="type"/>
+     </Option>
+    </data_defined_properties>
+    <layer enabled="1" pass="0" class="SimpleFill" locked="0" id="{d8565445-4b02-441e-9c02-e7bfb5466d7d}">
+     <Option type="Map">
+      <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale"/>
+      <Option value="255,255,255,255,rgb:1,1,1,1" type="QString" name="color"/>
+      <Option value="bevel" type="QString" name="joinstyle"/>
+      <Option value="0,0" type="QString" name="offset"/>
+      <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale"/>
+      <Option value="MM" type="QString" name="offset_unit"/>
+      <Option value="35,35,35,255,rgb:0.1372549,0.1372549,0.1372549,1" type="QString" name="outline_color"/>
+      <Option value="no" type="QString" name="outline_style"/>
+      <Option value="0.26" type="QString" name="outline_width"/>
+      <Option value="MM" type="QString" name="outline_width_unit"/>
+      <Option value="solid" type="QString" name="style"/>
+     </Option>
+     <data_defined_properties>
+      <Option type="Map">
+       <Option value="" type="QString" name="name"/>
+       <Option name="properties"/>
+       <Option value="collection" type="QString" name="type"/>
+      </Option>
+     </data_defined_properties>
+    </layer>
+   </symbol>
+  </fillSymbol2>
+ </LayoutItem>
+ <LayoutItem svgBorderWidth="0.2" resizeMode="0" file="base64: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" id="Logo Géodata Paris" northMode="0" frame="false" templateUuid="{5e44700c-639d-4425-95ad-6e24eb442ce8}" pictureHeight="11" svgBorderColor="0,0,0,255,rgb:0,0,0,1" type="65640" groupUuid="" referencePoint="0" northOffset="0" mode="2" excludeFromExports="0" mapUuid="" zValue="5" anchorPoint="0" frameJoinStyle="miter" blendMode="0" svgFillColor="255,255,255,255,rgb:1,1,1,1" pictureRotation="0" positionOnPage="264,199.5,mm" outlineWidthM="0.3,mm" itemRotation="0" uuid="{5e44700c-639d-4425-95ad-6e24eb442ce8}" pictureWidth="26.004" opacity="1" position="264,199.5,mm" visibility="1" background="false" positionLock="false" size="28,9,mm">
+  <FrameColor blue="0" red="0" green="0" alpha="255"/>
+  <BackgroundColor blue="255" red="255" green="255" alpha="255"/>
+  <LayoutObject>
+   <dataDefinedProperties>
+    <Option type="Map">
+     <Option value="" type="QString" name="name"/>
+     <Option name="properties"/>
+     <Option value="collection" type="QString" name="type"/>
+    </Option>
+   </dataDefinedProperties>
+   <customproperties>
+    <Option/>
+   </customproperties>
+  </LayoutObject>
+ </LayoutItem>
+ <LayoutItem isTemporal="0" keepLayerSet="true" followPreset="false" labelMargin="0,mm" id="Carte de détail" frame="false" templateUuid="{48518c5c-5161-43ab-97e7-f68be55546e2}" mapRotation="0" type="65639" groupUuid="" referencePoint="0" excludeFromExports="0" zValue="4" followPresetName="" frameJoinStyle="miter" blendMode="0" positionOnPage="216,144,mm" outlineWidthM="0.35,mm" itemRotation="0" uuid="{48518c5c-5161-43ab-97e7-f68be55546e2}" enableZRange="0" mapFlags="0" opacity="1" position="216,144,mm" visibility="1" drawCanvasItems="true" background="true" positionLock="false" size="73,46,mm">
+  <FrameColor blue="109" red="97" green="116" alpha="255"/>
+  <BackgroundColor blue="255" red="255" green="255" alpha="255"/>
+  <LayoutObject>
+   <dataDefinedProperties>
+    <Option type="Map">
+     <Option value="" type="QString" name="name"/>
+     <Option name="properties"/>
+     <Option value="collection" type="QString" name="type"/>
+    </Option>
+   </dataDefinedProperties>
+   <customproperties>
+    <Option/>
+   </customproperties>
+  </LayoutObject>
+  <Extent xmin="283637.6560864534" xmax="291137.6560864534" ymin="6246206.4571986478" ymax="6250932.4845959079"/>
+  <crs>
+   <spatialrefsys nativeFormat="Wkt">
+    <wkt>PROJCRS["WGS 84 / Pseudo-Mercator",BASEGEOGCRS["WGS 84",ENSEMBLE["World Geodetic System 1984 ensemble",MEMBER["World Geodetic System 1984 (Transit)"],MEMBER["World Geodetic System 1984 (G730)"],MEMBER["World Geodetic System 1984 (G873)"],MEMBER["World Geodetic System 1984 (G1150)"],MEMBER["World Geodetic System 1984 (G1674)"],MEMBER["World Geodetic System 1984 (G1762)"],MEMBER["World Geodetic System 1984 (G2139)"],MEMBER["World Geodetic System 1984 (G2296)"],ELLIPSOID["WGS 84",6378137,298.257223563,LENGTHUNIT["metre",1]],ENSEMBLEACCURACY[2.0]],PRIMEM["Greenwich",0,ANGLEUNIT["degree",0.0174532925199433]],ID["EPSG",4326]],CONVERSION["Popular Visualisation Pseudo-Mercator",METHOD["Popular Visualisation Pseudo Mercator",ID["EPSG",1024]],PARAMETER["Latitude of natural origin",0,ANGLEUNIT["degree",0.0174532925199433],ID["EPSG",8801]],PARAMETER["Longitude of natural origin",0,ANGLEUNIT["degree",0.0174532925199433],ID["EPSG",8802]],PARAMETER["False easting",0,LENGTHUNIT["metre",1],ID["EPSG",8806]],PARAMETER["False northing",0,LENGTHUNIT["metre",1],ID["EPSG",8807]]],CS[Cartesian,2],AXIS["easting (X)",east,ORDER[1],LENGTHUNIT["metre",1]],AXIS["northing (Y)",north,ORDER[2],LENGTHUNIT["metre",1]],USAGE[SCOPE["Web mapping and visualisation."],AREA["World between 85.06°S and 85.06°N."],BBOX[-85.06,-180,85.06,180]],ID["EPSG",3857]]</wkt>
+    <proj4>+proj=merc +a=6378137 +b=6378137 +lat_ts=0 +lon_0=0 +x_0=0 +y_0=0 +k=1 +units=m +nadgrids=@null +wktext +no_defs</proj4>
+    <srsid>3857</srsid>
+    <srid>3857</srid>
+    <authid>EPSG:3857</authid>
+    <description>WGS 84 / Pseudo-Mercator</description>
+    <projectionacronym>merc</projectionacronym>
+    <ellipsoidacronym>EPSG:7030</ellipsoidacronym>
+    <geographicflag>false</geographicflag>
+   </spatialrefsys>
+  </crs>
+  <LayerSet>
+   <Layer source="/Users/nono0302/Desktop/SIG_QGISM1S1/TP4. Paul ou localisation sous contraintes/Donnees_Creees/Raster_tous_criteres_modeleur.tif" provider="gdal" name="Raster_tous_criteres_modeleur">Raster_tous_criteres_modeleur_489aaf5f_8209_4a17_80c8_4497428bddbb</Layer>
+   <Layer source="crs=EPSG:3857&amp;format&amp;tilePixelRatio=1&amp;type=xyz&amp;url=https://tile.openstreetmap.org/%7Bz%7D/%7Bx%7D/%7By%7D.png&amp;zmax=19&amp;zmin=0" provider="wms" name="OpenStreetMap">_5adac70d_0345_4ccb_9cd1_ac4f9def1eda</Layer>
+  </LayerSet>
+  <AtlasMap atlasDriven="0" scalingMode="2" margin="0.10000000000000001"/>
+  <labelBlockingItems/>
+  <atlasClippingSettings enabled="0" forceLabelsInside="0" restrictLayers="0" clippingType="1">
+   <layersToClip/>
+  </atlasClippingSettings>
+  <itemClippingSettings enabled="0" clipSource="" forceLabelsInside="0" clippingType="1"/>
+ </LayoutItem>
+ <LayoutItem columnSpace="5" type="65642" id="Légende QGIS" uuid="{1db21524-622a-46a4-aea4-ad521f853667}" wmsLegendHeight="25" itemRotation="0" frameJoinStyle="miter" splitLayer="0" wmsLegendWidth="50" columnCount="2" boxSpace="1.5" symbolAlignment="1" maxSymbolSize="0" templateUuid="{1db21524-622a-46a4-aea4-ad521f853667}" rasterBorderColor="0,0,0,255,rgb:0,0,0,1" opacity="1" autoWrapLinesAfter="46" title="Légende" groupUuid="" wrapChar="" map_uuid="{1064bb07-e0de-4474-aa41-1bf90d98591c}" size="70,36,mm" blendMode="0" equalColumnWidth="1" resizeToContents="0" positionLock="false" frame="false" minSymbolSize="0" zValue="4" visibility="1" positionOnPage="8,131,mm" rasterBorderWidth="0" symbolWidth="7" rasterBorder="1" referencePoint="0" symbolHeight="4" legendFilterByAtlas="0" excludeFromExports="0" position="8,131,mm" background="false" titleAlignment="1" outlineWidthM="0.3,mm">
+  <FrameColor blue="0" red="0" green="0" alpha="255"/>
+  <BackgroundColor blue="255" red="255" green="255" alpha="255"/>
+  <LayoutObject>
+   <dataDefinedProperties>
+    <Option type="Map">
+     <Option value="" type="QString" name="name"/>
+     <Option name="properties"/>
+     <Option value="collection" type="QString" name="type"/>
+    </Option>
+   </dataDefinedProperties>
+   <customproperties>
+    <Option/>
+   </customproperties>
+  </LayoutObject>
+  <filterByMaps>
+   <map uuid="{1064bb07-e0de-4474-aa41-1bf90d98591c}"/>
+  </filterByMaps>
+  <styles>
+   <style alignment="1" marginLeft="2" indent="0" marginTop="2" name="title" marginRight="2" marginBottom="2">
+    <text-style fontSize="11" tabStopDistanceUnit="Percentage" fontSizeUnit="Point" fontWeight="75" forcedBold="0" fontWordSpacing="0" textColor="38,59,56,255,rgb:0.1490196,0.2313725,0.2196078,1" previewBkgrdColor="255,255,255,255,rgb:1,1,1,1" tabStopDistance="6" multilineHeight="1.1000000000000001" tabStopDistanceMapUnitScale="3x:0,0,0,0,0,0" fontSizeMapUnitScale="3x:0,0,0,0,0,0" multilineHeightUnit="Percentage" forcedItalic="0" textOpacity="1" blendMode="0" fontItalic="0" fontUnderline="0" fontStrikeout="0" textOrientation="horizontal" fontFamily="Arial" allowHtml="0" capitalization="0" fontKerning="1" fontLetterSpacing="0" namedStyle="">
+     <families/>
+     <text-buffer bufferDraw="0" bufferOpacity="1" bufferBlendMode="0" bufferSizeUnits="MM" bufferColor="255,255,255,255,rgb:1,1,1,1" bufferJoinStyle="128" bufferNoFill="1" bufferSizeMapUnitScale="3x:0,0,0,0,0,0" bufferSize="1"/>
+     <text-mask maskType="0" maskEnabled="0" maskSize="1.5" maskSize2="1.5" maskSizeUnits="MM" maskJoinStyle="128" maskedSymbolLayers="" maskOpacity="1" maskSizeMapUnitScale="3x:0,0,0,0,0,0"/>
+     <background shapeOffsetUnit="MM" shapeRadiiMapUnitScale="3x:0,0,0,0,0,0" shapeJoinStyle="64" shapeOffsetMapUnitScale="3x:0,0,0,0,0,0" shapeOffsetX="0" shapeRadiiX="0" shapeOffsetY="0" shapeRadiiY="0" shapeRadiiUnit="MM" shapeSizeType="0" shapeSizeUnit="MM" shapeBorderWidthUnit="MM" shapeType="0" shapeBorderWidth="0" shapeBlendMode="0" shapeFillColor="255,255,255,255,rgb:1,1,1,1" shapeOpacity="1" shapeSizeMapUnitScale="3x:0,0,0,0,0,0" shapeRotationType="0" shapeBorderColor="128,128,128,255,rgb:0.5019608,0.5019608,0.5019608,1" shapeSizeX="0" shapeRotation="0" shapeSVGFile="" shapeSizeY="0" shapeBorderWidthMapUnitScale="3x:0,0,0,0,0,0" shapeDraw="0">
+      <symbol is_animated="0" type="fill" clip_to_extent="1" force_rhr="0" name="fillSymbol" frame_rate="10" alpha="1">
+       <data_defined_properties>
+        <Option type="Map">
+         <Option value="" type="QString" name="name"/>
+         <Option name="properties"/>
+         <Option value="collection" type="QString" name="type"/>
+        </Option>
+       </data_defined_properties>
+       <layer enabled="1" pass="0" class="SimpleFill" locked="0" id="">
+        <Option type="Map">
+         <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale"/>
+         <Option value="255,255,255,255,rgb:1,1,1,1" type="QString" name="color"/>
+         <Option value="bevel" type="QString" name="joinstyle"/>
+         <Option value="0,0" type="QString" name="offset"/>
+         <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale"/>
+         <Option value="MM" type="QString" name="offset_unit"/>
+         <Option value="128,128,128,255,rgb:0.5019608,0.5019608,0.5019608,1" type="QString" name="outline_color"/>
+         <Option value="no" type="QString" name="outline_style"/>
+         <Option value="0" type="QString" name="outline_width"/>
+         <Option value="MM" type="QString" name="outline_width_unit"/>
+         <Option value="solid" type="QString" name="style"/>
+        </Option>
+        <data_defined_properties>
+         <Option type="Map">
+          <Option value="" type="QString" name="name"/>
+          <Option name="properties"/>
+          <Option value="collection" type="QString" name="type"/>
+         </Option>
+        </data_defined_properties>
+       </layer>
+      </symbol>
+     </background>
+     <shadow shadowColor="0,0,0,255,rgb:0,0,0,1" shadowOffsetMapUnitScale="3x:0,0,0,0,0,0" shadowOffsetDist="1" shadowBlendMode="6" shadowScale="100" shadowRadius="1.5" shadowRadiusUnit="MM" shadowOpacity="0.69999999999999996" shadowOffsetUnit="MM" shadowOffsetGlobal="1" shadowRadiusMapUnitScale="3x:0,0,0,0,0,0" shadowOffsetAngle="135" shadowDraw="0" shadowUnder="0" shadowRadiusAlphaOnly="0"/>
+     <dd_properties>
+      <Option type="Map">
+       <Option value="" type="QString" name="name"/>
+       <Option name="properties"/>
+       <Option value="collection" type="QString" name="type"/>
+      </Option>
+     </dd_properties>
+    </text-style>
+   </style>
+   <style alignment="1" marginLeft="2" indent="0" marginTop="2" name="group" marginRight="2" marginBottom="2">
+    <text-style fontSize="9" tabStopDistanceUnit="Percentage" fontSizeUnit="Point" fontWeight="75" forcedBold="0" fontWordSpacing="0" textColor="38,59,56,255,rgb:0.1490196,0.2313725,0.2196078,1" previewBkgrdColor="255,255,255,255,rgb:1,1,1,1" tabStopDistance="6" multilineHeight="1.1000000000000001" tabStopDistanceMapUnitScale="3x:0,0,0,0,0,0" fontSizeMapUnitScale="3x:0,0,0,0,0,0" multilineHeightUnit="Percentage" forcedItalic="0" textOpacity="1" blendMode="0" fontItalic="0" fontUnderline="0" fontStrikeout="0" textOrientation="horizontal" fontFamily="Arial" allowHtml="0" capitalization="0" fontKerning="1" fontLetterSpacing="0" namedStyle="">
+     <families/>
+     <text-buffer bufferDraw="0" bufferOpacity="1" bufferBlendMode="0" bufferSizeUnits="MM" bufferColor="255,255,255,255,rgb:1,1,1,1" bufferJoinStyle="128" bufferNoFill="1" bufferSizeMapUnitScale="3x:0,0,0,0,0,0" bufferSize="1"/>
+     <text-mask maskType="0" maskEnabled="0" maskSize="1.5" maskSize2="1.5" maskSizeUnits="MM" maskJoinStyle="128" maskedSymbolLayers="" maskOpacity="1" maskSizeMapUnitScale="3x:0,0,0,0,0,0"/>
+     <background shapeOffsetUnit="MM" shapeRadiiMapUnitScale="3x:0,0,0,0,0,0" shapeJoinStyle="64" shapeOffsetMapUnitScale="3x:0,0,0,0,0,0" shapeOffsetX="0" shapeRadiiX="0" shapeOffsetY="0" shapeRadiiY="0" shapeRadiiUnit="MM" shapeSizeType="0" shapeSizeUnit="MM" shapeBorderWidthUnit="MM" shapeType="0" shapeBorderWidth="0" shapeBlendMode="0" shapeFillColor="255,255,255,255,rgb:1,1,1,1" shapeOpacity="1" shapeSizeMapUnitScale="3x:0,0,0,0,0,0" shapeRotationType="0" shapeBorderColor="128,128,128,255,rgb:0.5019608,0.5019608,0.5019608,1" shapeSizeX="0" shapeRotation="0" shapeSVGFile="" shapeSizeY="0" shapeBorderWidthMapUnitScale="3x:0,0,0,0,0,0" shapeDraw="0">
+      <symbol is_animated="0" type="fill" clip_to_extent="1" force_rhr="0" name="fillSymbol" frame_rate="10" alpha="1">
+       <data_defined_properties>
+        <Option type="Map">
+         <Option value="" type="QString" name="name"/>
+         <Option name="properties"/>
+         <Option value="collection" type="QString" name="type"/>
+        </Option>
+       </data_defined_properties>
+       <layer enabled="1" pass="0" class="SimpleFill" locked="0" id="">
+        <Option type="Map">
+         <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale"/>
+         <Option value="255,255,255,255,rgb:1,1,1,1" type="QString" name="color"/>
+         <Option value="bevel" type="QString" name="joinstyle"/>
+         <Option value="0,0" type="QString" name="offset"/>
+         <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale"/>
+         <Option value="MM" type="QString" name="offset_unit"/>
+         <Option value="128,128,128,255,rgb:0.5019608,0.5019608,0.5019608,1" type="QString" name="outline_color"/>
+         <Option value="no" type="QString" name="outline_style"/>
+         <Option value="0" type="QString" name="outline_width"/>
+         <Option value="MM" type="QString" name="outline_width_unit"/>
+         <Option value="solid" type="QString" name="style"/>
+        </Option>
+        <data_defined_properties>
+         <Option type="Map">
+          <Option value="" type="QString" name="name"/>
+          <Option name="properties"/>
+          <Option value="collection" type="QString" name="type"/>
+         </Option>
+        </data_defined_properties>
+       </layer>
+      </symbol>
+     </background>
+     <shadow shadowColor="0,0,0,255,rgb:0,0,0,1" shadowOffsetMapUnitScale="3x:0,0,0,0,0,0" shadowOffsetDist="1" shadowBlendMode="6" shadowScale="100" shadowRadius="1.5" shadowRadiusUnit="MM" shadowOpacity="0.69999999999999996" shadowOffsetUnit="MM" shadowOffsetGlobal="1" shadowRadiusMapUnitScale="3x:0,0,0,0,0,0" shadowOffsetAngle="135" shadowDraw="0" shadowUnder="0" shadowRadiusAlphaOnly="0"/>
+     <dd_properties>
+      <Option type="Map">
+       <Option value="" type="QString" name="name"/>
+       <Option name="properties"/>
+       <Option value="collection" type="QString" name="type"/>
+      </Option>
+     </dd_properties>
+    </text-style>
+   </style>
+   <style alignment="1" marginLeft="1.4" indent="0" marginTop="1.4" name="subgroup" marginRight="1.4" marginBottom="1.4">
+    <text-style fontSize="8.5" tabStopDistanceUnit="Percentage" fontSizeUnit="Point" fontWeight="63" forcedBold="0" fontWordSpacing="0" textColor="38,59,56,255,rgb:0.1490196,0.2313725,0.2196078,1" previewBkgrdColor="255,255,255,255,rgb:1,1,1,1" tabStopDistance="6" multilineHeight="1.1000000000000001" tabStopDistanceMapUnitScale="3x:0,0,0,0,0,0" fontSizeMapUnitScale="3x:0,0,0,0,0,0" multilineHeightUnit="Percentage" forcedItalic="0" textOpacity="1" blendMode="0" fontItalic="0" fontUnderline="0" fontStrikeout="0" textOrientation="horizontal" fontFamily="Arial" allowHtml="0" capitalization="0" fontKerning="1" fontLetterSpacing="0" namedStyle="">
+     <families/>
+     <text-buffer bufferDraw="0" bufferOpacity="1" bufferBlendMode="0" bufferSizeUnits="MM" bufferColor="255,255,255,255,rgb:1,1,1,1" bufferJoinStyle="128" bufferNoFill="1" bufferSizeMapUnitScale="3x:0,0,0,0,0,0" bufferSize="1"/>
+     <text-mask maskType="0" maskEnabled="0" maskSize="1.5" maskSize2="1.5" maskSizeUnits="MM" maskJoinStyle="128" maskedSymbolLayers="" maskOpacity="1" maskSizeMapUnitScale="3x:0,0,0,0,0,0"/>
+     <background shapeOffsetUnit="MM" shapeRadiiMapUnitScale="3x:0,0,0,0,0,0" shapeJoinStyle="64" shapeOffsetMapUnitScale="3x:0,0,0,0,0,0" shapeOffsetX="0" shapeRadiiX="0" shapeOffsetY="0" shapeRadiiY="0" shapeRadiiUnit="MM" shapeSizeType="0" shapeSizeUnit="MM" shapeBorderWidthUnit="MM" shapeType="0" shapeBorderWidth="0" shapeBlendMode="0" shapeFillColor="255,255,255,255,rgb:1,1,1,1" shapeOpacity="1" shapeSizeMapUnitScale="3x:0,0,0,0,0,0" shapeRotationType="0" shapeBorderColor="128,128,128,255,rgb:0.5019608,0.5019608,0.5019608,1" shapeSizeX="0" shapeRotation="0" shapeSVGFile="" shapeSizeY="0" shapeBorderWidthMapUnitScale="3x:0,0,0,0,0,0" shapeDraw="0">
+      <symbol is_animated="0" type="fill" clip_to_extent="1" force_rhr="0" name="fillSymbol" frame_rate="10" alpha="1">
+       <data_defined_properties>
+        <Option type="Map">
+         <Option value="" type="QString" name="name"/>
+         <Option name="properties"/>
+         <Option value="collection" type="QString" name="type"/>
+        </Option>
+       </data_defined_properties>
+       <layer enabled="1" pass="0" class="SimpleFill" locked="0" id="">
+        <Option type="Map">
+         <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale"/>
+         <Option value="255,255,255,255,rgb:1,1,1,1" type="QString" name="color"/>
+         <Option value="bevel" type="QString" name="joinstyle"/>
+         <Option value="0,0" type="QString" name="offset"/>
+         <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale"/>
+         <Option value="MM" type="QString" name="offset_unit"/>
+         <Option value="128,128,128,255,rgb:0.5019608,0.5019608,0.5019608,1" type="QString" name="outline_color"/>
+         <Option value="no" type="QString" name="outline_style"/>
+         <Option value="0" type="QString" name="outline_width"/>
+         <Option value="MM" type="QString" name="outline_width_unit"/>
+         <Option value="solid" type="QString" name="style"/>
+        </Option>
+        <data_defined_properties>
+         <Option type="Map">
+          <Option value="" type="QString" name="name"/>
+          <Option name="properties"/>
+          <Option value="collection" type="QString" name="type"/>
+         </Option>
+        </data_defined_properties>
+       </layer>
+      </symbol>
+     </background>
+     <shadow shadowColor="0,0,0,255,rgb:0,0,0,1" shadowOffsetMapUnitScale="3x:0,0,0,0,0,0" shadowOffsetDist="1" shadowBlendMode="6" shadowScale="100" shadowRadius="1.5" shadowRadiusUnit="MM" shadowOpacity="0.69999999999999996" shadowOffsetUnit="MM" shadowOffsetGlobal="1" shadowRadiusMapUnitScale="3x:0,0,0,0,0,0" shadowOffsetAngle="135" shadowDraw="0" shadowUnder="0" shadowRadiusAlphaOnly="0"/>
+     <dd_properties>
+      <Option type="Map">
+       <Option value="" type="QString" name="name"/>
+       <Option name="properties"/>
+       <Option value="collection" type="QString" name="type"/>
+      </Option>
+     </dd_properties>
+    </text-style>
+   </style>
+   <style alignment="1" marginLeft="0.8" indent="0" marginTop="0.8" name="symbol" marginRight="0.8" marginBottom="0.8">
+    <text-style fontSize="10" tabStopDistanceUnit="Percentage" fontSizeUnit="Point" fontWeight="50" forcedBold="0" fontWordSpacing="0" textColor="0,0,0,255,rgb:0,0,0,1" previewBkgrdColor="255,255,255,255,rgb:1,1,1,1" tabStopDistance="6" multilineHeight="1" tabStopDistanceMapUnitScale="3x:0,0,0,0,0,0" fontSizeMapUnitScale="3x:0,0,0,0,0,0" multilineHeightUnit="Percentage" forcedItalic="0" textOpacity="1" blendMode="0" fontItalic="0" fontUnderline="0" fontStrikeout="0" textOrientation="horizontal" fontFamily=".AppleSystemUIFont" allowHtml="0" capitalization="0" fontKerning="1" fontLetterSpacing="0" namedStyle="">
+     <families/>
+     <text-buffer bufferDraw="0" bufferOpacity="1" bufferBlendMode="0" bufferSizeUnits="MM" bufferColor="255,255,255,255,rgb:1,1,1,1" bufferJoinStyle="128" bufferNoFill="1" bufferSizeMapUnitScale="3x:0,0,0,0,0,0" bufferSize="1"/>
+     <text-mask maskType="0" maskEnabled="0" maskSize="1.5" maskSize2="1.5" maskSizeUnits="MM" maskJoinStyle="128" maskedSymbolLayers="" maskOpacity="1" maskSizeMapUnitScale="3x:0,0,0,0,0,0"/>
+     <background shapeOffsetUnit="MM" shapeRadiiMapUnitScale="3x:0,0,0,0,0,0" shapeJoinStyle="64" shapeOffsetMapUnitScale="3x:0,0,0,0,0,0" shapeOffsetX="0" shapeRadiiX="0" shapeOffsetY="0" shapeRadiiY="0" shapeRadiiUnit="MM" shapeSizeType="0" shapeSizeUnit="MM" shapeBorderWidthUnit="MM" shapeType="0" shapeBorderWidth="0" shapeBlendMode="0" shapeFillColor="255,255,255,255,rgb:1,1,1,1" shapeOpacity="1" shapeSizeMapUnitScale="3x:0,0,0,0,0,0" shapeRotationType="0" shapeBorderColor="128,128,128,255,rgb:0.5019608,0.5019608,0.5019608,1" shapeSizeX="0" shapeRotation="0" shapeSVGFile="" shapeSizeY="0" shapeBorderWidthMapUnitScale="3x:0,0,0,0,0,0" shapeDraw="0">
+      <symbol is_animated="0" type="fill" clip_to_extent="1" force_rhr="0" name="fillSymbol" frame_rate="10" alpha="1">
+       <data_defined_properties>
+        <Option type="Map">
+         <Option value="" type="QString" name="name"/>
+         <Option name="properties"/>
+         <Option value="collection" type="QString" name="type"/>
+        </Option>
+       </data_defined_properties>
+       <layer enabled="1" pass="0" class="SimpleFill" locked="0" id="">
+        <Option type="Map">
+         <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale"/>
+         <Option value="255,255,255,255,rgb:1,1,1,1" type="QString" name="color"/>
+         <Option value="bevel" type="QString" name="joinstyle"/>
+         <Option value="0,0" type="QString" name="offset"/>
+         <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale"/>
+         <Option value="MM" type="QString" name="offset_unit"/>
+         <Option value="128,128,128,255,rgb:0.5019608,0.5019608,0.5019608,1" type="QString" name="outline_color"/>
+         <Option value="no" type="QString" name="outline_style"/>
+         <Option value="0" type="QString" name="outline_width"/>
+         <Option value="MM" type="QString" name="outline_width_unit"/>
+         <Option value="solid" type="QString" name="style"/>
+        </Option>
+        <data_defined_properties>
+         <Option type="Map">
+          <Option value="" type="QString" name="name"/>
+          <Option name="properties"/>
+          <Option value="collection" type="QString" name="type"/>
+         </Option>
+        </data_defined_properties>
+       </layer>
+      </symbol>
+     </background>
+     <shadow shadowColor="0,0,0,255,rgb:0,0,0,1" shadowOffsetMapUnitScale="3x:0,0,0,0,0,0" shadowOffsetDist="1" shadowBlendMode="6" shadowScale="100" shadowRadius="1.5" shadowRadiusUnit="MM" shadowOpacity="0.69999999999999996" shadowOffsetUnit="MM" shadowOffsetGlobal="1" shadowRadiusMapUnitScale="3x:0,0,0,0,0,0" shadowOffsetAngle="135" shadowDraw="0" shadowUnder="0" shadowRadiusAlphaOnly="0"/>
+     <dd_properties>
+      <Option type="Map">
+       <Option value="" type="QString" name="name"/>
+       <Option name="properties"/>
+       <Option value="collection" type="QString" name="type"/>
+      </Option>
+     </dd_properties>
+    </text-style>
+   </style>
+   <style alignment="1" marginLeft="0.8" indent="0" marginTop="0.8" name="symbolLabel" marginRight="0.8" marginBottom="0.8">
+    <text-style fontSize="8" tabStopDistanceUnit="Percentage" fontSizeUnit="Point" fontWeight="50" forcedBold="0" fontWordSpacing="0" textColor="38,59,56,255,rgb:0.1490196,0.2313725,0.2196078,1" previewBkgrdColor="255,255,255,255,rgb:1,1,1,1" tabStopDistance="6" multilineHeight="1.1000000000000001" tabStopDistanceMapUnitScale="3x:0,0,0,0,0,0" fontSizeMapUnitScale="3x:0,0,0,0,0,0" multilineHeightUnit="Percentage" forcedItalic="0" textOpacity="1" blendMode="0" fontItalic="0" fontUnderline="0" fontStrikeout="0" textOrientation="horizontal" fontFamily="Arial" allowHtml="0" capitalization="0" fontKerning="1" fontLetterSpacing="0" namedStyle="">
+     <families/>
+     <text-buffer bufferDraw="0" bufferOpacity="1" bufferBlendMode="0" bufferSizeUnits="MM" bufferColor="255,255,255,255,rgb:1,1,1,1" bufferJoinStyle="128" bufferNoFill="1" bufferSizeMapUnitScale="3x:0,0,0,0,0,0" bufferSize="1"/>
+     <text-mask maskType="0" maskEnabled="0" maskSize="1.5" maskSize2="1.5" maskSizeUnits="MM" maskJoinStyle="128" maskedSymbolLayers="" maskOpacity="1" maskSizeMapUnitScale="3x:0,0,0,0,0,0"/>
+     <background shapeOffsetUnit="MM" shapeRadiiMapUnitScale="3x:0,0,0,0,0,0" shapeJoinStyle="64" shapeOffsetMapUnitScale="3x:0,0,0,0,0,0" shapeOffsetX="0" shapeRadiiX="0" shapeOffsetY="0" shapeRadiiY="0" shapeRadiiUnit="MM" shapeSizeType="0" shapeSizeUnit="MM" shapeBorderWidthUnit="MM" shapeType="0" shapeBorderWidth="0" shapeBlendMode="0" shapeFillColor="255,255,255,255,rgb:1,1,1,1" shapeOpacity="1" shapeSizeMapUnitScale="3x:0,0,0,0,0,0" shapeRotationType="0" shapeBorderColor="128,128,128,255,rgb:0.5019608,0.5019608,0.5019608,1" shapeSizeX="0" shapeRotation="0" shapeSVGFile="" shapeSizeY="0" shapeBorderWidthMapUnitScale="3x:0,0,0,0,0,0" shapeDraw="0">
+      <symbol is_animated="0" type="fill" clip_to_extent="1" force_rhr="0" name="fillSymbol" frame_rate="10" alpha="1">
+       <data_defined_properties>
+        <Option type="Map">
+         <Option value="" type="QString" name="name"/>
+         <Option name="properties"/>
+         <Option value="collection" type="QString" name="type"/>
+        </Option>
+       </data_defined_properties>
+       <layer enabled="1" pass="0" class="SimpleFill" locked="0" id="">
+        <Option type="Map">
+         <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale"/>
+         <Option value="255,255,255,255,rgb:1,1,1,1" type="QString" name="color"/>
+         <Option value="bevel" type="QString" name="joinstyle"/>
+         <Option value="0,0" type="QString" name="offset"/>
+         <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale"/>
+         <Option value="MM" type="QString" name="offset_unit"/>
+         <Option value="128,128,128,255,rgb:0.5019608,0.5019608,0.5019608,1" type="QString" name="outline_color"/>
+         <Option value="no" type="QString" name="outline_style"/>
+         <Option value="0" type="QString" name="outline_width"/>
+         <Option value="MM" type="QString" name="outline_width_unit"/>
+         <Option value="solid" type="QString" name="style"/>
+        </Option>
+        <data_defined_properties>
+         <Option type="Map">
+          <Option value="" type="QString" name="name"/>
+          <Option name="properties"/>
+          <Option value="collection" type="QString" name="type"/>
+         </Option>
+        </data_defined_properties>
+       </layer>
+      </symbol>
+     </background>
+     <shadow shadowColor="0,0,0,255,rgb:0,0,0,1" shadowOffsetMapUnitScale="3x:0,0,0,0,0,0" shadowOffsetDist="1" shadowBlendMode="6" shadowScale="100" shadowRadius="1.5" shadowRadiusUnit="MM" shadowOpacity="0.69999999999999996" shadowOffsetUnit="MM" shadowOffsetGlobal="1" shadowRadiusMapUnitScale="3x:0,0,0,0,0,0" shadowOffsetAngle="135" shadowDraw="0" shadowUnder="0" shadowRadiusAlphaOnly="0"/>
+     <dd_properties>
+      <Option type="Map">
+       <Option value="" type="QString" name="name"/>
+       <Option name="properties"/>
+       <Option value="collection" type="QString" name="type"/>
+      </Option>
+     </dd_properties>
+    </text-style>
+   </style>
+  </styles>
+  <layer-tree-group>
+   <customproperties>
+    <Option/>
+   </customproperties>
+   <layer-tree-layer checked="Qt::Checked" legend_exp="" legend_split_behavior="0" source="/Users/nono0302/Desktop/SIG_QGISM1S1/TP4. Paul ou localisation sous contraintes/Donnees_Creees/Raster_tous_criteres_modeleur.tif" patch_size="-1,-1" providerKey="gdal" name="Raster_tous_criteres_modeleur" id="Raster_tous_criteres_modeleur_489aaf5f_8209_4a17_80c8_4497428bddbb" expanded="0">
+    <customproperties>
+     <Option type="Map">
+      <Option value="{{ Couche principale }}" type="QString" name="cached_name"/>
+      <Option value="{{ Couche principale }}" type="QString" name="legend/title-label"/>
+     </Option>
+    </customproperties>
+   </layer-tree-layer>
+   <custom-order enabled="0"/>
+  </layer-tree-group>
+ </LayoutItem>
+ <LayoutItem id="Fond légende" frame="false" templateUuid="{925f74fc-4370-4c9b-a526-7b53e9a902dc}" type="65643" groupUuid="" referencePoint="0" shapeType="1" excludeFromExports="0" zValue="3" frameJoinStyle="miter" blendMode="0" positionOnPage="5,128,mm" outlineWidthM="0.3,mm" itemRotation="0" uuid="{925f74fc-4370-4c9b-a526-7b53e9a902dc}" opacity="1" position="5,128,mm" visibility="1" cornerRadiusMeasure="0,mm" background="false" positionLock="false" size="76,42,mm">
+  <FrameColor blue="0" red="0" green="0" alpha="255"/>
+  <BackgroundColor blue="255" red="255" green="255" alpha="255"/>
+  <LayoutObject>
+   <dataDefinedProperties>
+    <Option type="Map">
+     <Option value="" type="QString" name="name"/>
+     <Option name="properties"/>
+     <Option value="collection" type="QString" name="type"/>
+    </Option>
+   </dataDefinedProperties>
+   <customproperties>
+    <Option/>
+   </customproperties>
+  </LayoutObject>
+  <symbol is_animated="0" type="fill" clip_to_extent="1" force_rhr="0" name="" frame_rate="10" alpha="1">
+   <data_defined_properties>
+    <Option type="Map">
+     <Option value="" type="QString" name="name"/>
+     <Option name="properties"/>
+     <Option value="collection" type="QString" name="type"/>
+    </Option>
+   </data_defined_properties>
+   <layer enabled="1" pass="0" class="SimpleFill" locked="0" id="{5146e869-c76d-46ab-8a87-35fe5d01000a}">
+    <Option type="Map">
+     <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale"/>
+     <Option value="255,255,255,190,rgb:1,1,1,0.745098" type="QString" name="color"/>
+     <Option value="round" type="QString" name="joinstyle"/>
+     <Option value="0,0" type="QString" name="offset"/>
+     <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale"/>
+     <Option value="MM" type="QString" name="offset_unit"/>
+     <Option value="112,132,126,180,rgb:0.4392157,0.5176471,0.4941176,0.7058824" type="QString" name="outline_color"/>
+     <Option value="solid" type="QString" name="outline_style"/>
+     <Option value="0.25" type="QString" name="outline_width"/>
+     <Option value="MM" type="QString" name="outline_width_unit"/>
+     <Option value="solid" type="QString" name="style"/>
+    </Option>
+    <data_defined_properties>
+     <Option type="Map">
+      <Option value="" type="QString" name="name"/>
+      <Option name="properties"/>
+      <Option value="collection" type="QString" name="type"/>
+     </Option>
+    </data_defined_properties>
+   </layer>
+  </symbol>
+ </LayoutItem>
+ <LayoutItem id="Fond orientation et échelle" frame="false" templateUuid="{45ecfb16-dd0a-4e4a-a928-c6e266bfa10b}" type="65643" groupUuid="" referencePoint="0" shapeType="1" excludeFromExports="0" zValue="3" frameJoinStyle="miter" blendMode="0" positionOnPage="5,22,mm" outlineWidthM="0.3,mm" itemRotation="0" uuid="{45ecfb16-dd0a-4e4a-a928-c6e266bfa10b}" opacity="1" position="5,22,mm" visibility="1" cornerRadiusMeasure="0,mm" background="false" positionLock="false" size="38,26,mm">
+  <FrameColor blue="0" red="0" green="0" alpha="255"/>
+  <BackgroundColor blue="255" red="255" green="255" alpha="255"/>
+  <LayoutObject>
+   <dataDefinedProperties>
+    <Option type="Map">
+     <Option value="" type="QString" name="name"/>
+     <Option name="properties"/>
+     <Option value="collection" type="QString" name="type"/>
+    </Option>
+   </dataDefinedProperties>
+   <customproperties>
+    <Option/>
+   </customproperties>
+  </LayoutObject>
+  <symbol is_animated="0" type="fill" clip_to_extent="1" force_rhr="0" name="" frame_rate="10" alpha="1">
+   <data_defined_properties>
+    <Option type="Map">
+     <Option value="" type="QString" name="name"/>
+     <Option name="properties"/>
+     <Option value="collection" type="QString" name="type"/>
+    </Option>
+   </data_defined_properties>
+   <layer enabled="1" pass="0" class="SimpleFill" locked="0" id="{a6651037-07cb-4a6a-bfac-2ab5cdaad14e}">
+    <Option type="Map">
+     <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale"/>
+     <Option value="255,255,255,190,rgb:1,1,1,0.745098" type="QString" name="color"/>
+     <Option value="round" type="QString" name="joinstyle"/>
+     <Option value="0,0" type="QString" name="offset"/>
+     <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale"/>
+     <Option value="MM" type="QString" name="offset_unit"/>
+     <Option value="112,132,126,180,rgb:0.4392157,0.5176471,0.4941176,0.7058824" type="QString" name="outline_color"/>
+     <Option value="solid" type="QString" name="outline_style"/>
+     <Option value="0.25" type="QString" name="outline_width"/>
+     <Option value="MM" type="QString" name="outline_width_unit"/>
+     <Option value="solid" type="QString" name="style"/>
+    </Option>
+    <data_defined_properties>
+     <Option type="Map">
+      <Option value="" type="QString" name="name"/>
+      <Option name="properties"/>
+      <Option value="collection" type="QString" name="type"/>
+     </Option>
+    </data_defined_properties>
+   </layer>
+  </symbol>
+ </LayoutItem>
+ <LayoutItem id="Fond carte de détail" frame="false" templateUuid="{0afd47a4-afcc-47a6-a341-4caec38f2017}" type="65643" groupUuid="" referencePoint="0" shapeType="1" excludeFromExports="0" zValue="3" frameJoinStyle="miter" blendMode="0" positionOnPage="213,141,mm" outlineWidthM="0.3,mm" itemRotation="0" uuid="{0afd47a4-afcc-47a6-a341-4caec38f2017}" opacity="1" position="213,141,mm" visibility="1" cornerRadiusMeasure="0,mm" background="false" positionLock="false" size="79,52,mm">
+  <FrameColor blue="0" red="0" green="0" alpha="255"/>
+  <BackgroundColor blue="255" red="255" green="255" alpha="255"/>
+  <LayoutObject>
+   <dataDefinedProperties>
+    <Option type="Map">
+     <Option value="" type="QString" name="name"/>
+     <Option name="properties"/>
+     <Option value="collection" type="QString" name="type"/>
+    </Option>
+   </dataDefinedProperties>
+   <customproperties>
+    <Option/>
+   </customproperties>
+  </LayoutObject>
+  <symbol is_animated="0" type="fill" clip_to_extent="1" force_rhr="0" name="" frame_rate="10" alpha="1">
+   <data_defined_properties>
+    <Option type="Map">
+     <Option value="" type="QString" name="name"/>
+     <Option name="properties"/>
+     <Option value="collection" type="QString" name="type"/>
+    </Option>
+   </data_defined_properties>
+   <layer enabled="1" pass="0" class="SimpleFill" locked="0" id="{36d0d145-7a27-45e4-853b-0a6e21d63b8a}">
+    <Option type="Map">
+     <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale"/>
+     <Option value="255,255,255,190,rgb:1,1,1,0.745098" type="QString" name="color"/>
+     <Option value="round" type="QString" name="joinstyle"/>
+     <Option value="0,0" type="QString" name="offset"/>
+     <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale"/>
+     <Option value="MM" type="QString" name="offset_unit"/>
+     <Option value="112,132,126,180,rgb:0.4392157,0.5176471,0.4941176,0.7058824" type="QString" name="outline_color"/>
+     <Option value="solid" type="QString" name="outline_style"/>
+     <Option value="0.25" type="QString" name="outline_width"/>
+     <Option value="MM" type="QString" name="outline_width_unit"/>
+     <Option value="solid" type="QString" name="style"/>
+    </Option>
+    <data_defined_properties>
+     <Option type="Map">
+      <Option value="" type="QString" name="name"/>
+      <Option name="properties"/>
+      <Option value="collection" type="QString" name="type"/>
+     </Option>
+    </data_defined_properties>
+   </layer>
+  </symbol>
+ </LayoutItem>
+ <LayoutItem id="Fond informations supplémentaires" frame="false" templateUuid="{3b263543-e219-487b-ac7b-b2d37a439967}" type="65643" groupUuid="" referencePoint="0" shapeType="1" excludeFromExports="0" zValue="3" frameJoinStyle="miter" blendMode="0" positionOnPage="5,172,mm" outlineWidthM="0.3,mm" itemRotation="0" uuid="{3b263543-e219-487b-ac7b-b2d37a439967}" opacity="1" position="5,172,mm" visibility="1" cornerRadiusMeasure="0,mm" background="false" positionLock="false" size="76,21,mm">
+  <FrameColor blue="0" red="0" green="0" alpha="255"/>
+  <BackgroundColor blue="255" red="255" green="255" alpha="255"/>
+  <LayoutObject>
+   <dataDefinedProperties>
+    <Option type="Map">
+     <Option value="" type="QString" name="name"/>
+     <Option name="properties"/>
+     <Option value="collection" type="QString" name="type"/>
+    </Option>
+   </dataDefinedProperties>
+   <customproperties>
+    <Option/>
+   </customproperties>
+  </LayoutObject>
+  <symbol is_animated="0" type="fill" clip_to_extent="1" force_rhr="0" name="" frame_rate="10" alpha="1">
+   <data_defined_properties>
+    <Option type="Map">
+     <Option value="" type="QString" name="name"/>
+     <Option name="properties"/>
+     <Option value="collection" type="QString" name="type"/>
+    </Option>
+   </data_defined_properties>
+   <layer enabled="1" pass="0" class="SimpleFill" locked="0" id="{9e970c68-5ad1-4c18-829c-447aff370835}">
+    <Option type="Map">
+     <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale"/>
+     <Option value="255,255,255,190,rgb:1,1,1,0.745098" type="QString" name="color"/>
+     <Option value="round" type="QString" name="joinstyle"/>
+     <Option value="0,0" type="QString" name="offset"/>
+     <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale"/>
+     <Option value="MM" type="QString" name="offset_unit"/>
+     <Option value="112,132,126,180,rgb:0.4392157,0.5176471,0.4941176,0.7058824" type="QString" name="outline_color"/>
+     <Option value="solid" type="QString" name="outline_style"/>
+     <Option value="0.25" type="QString" name="outline_width"/>
+     <Option value="MM" type="QString" name="outline_width_unit"/>
+     <Option value="solid" type="QString" name="style"/>
+    </Option>
+    <data_defined_properties>
+     <Option type="Map">
+      <Option value="" type="QString" name="name"/>
+      <Option name="properties"/>
+      <Option value="collection" type="QString" name="type"/>
+     </Option>
+    </data_defined_properties>
+   </layer>
+  </symbol>
+ </LayoutItem>
+ <LayoutItem isTemporal="0" keepLayerSet="true" followPreset="false" labelMargin="0,mm" id="Carte principale" frame="false" templateUuid="{1064bb07-e0de-4474-aa41-1bf90d98591c}" mapRotation="0" type="65639" groupUuid="" referencePoint="0" excludeFromExports="0" zValue="1" followPresetName="" frameJoinStyle="miter" blendMode="0" positionOnPage="0,17,mm" outlineWidthM="0.3,mm" itemRotation="0" uuid="{1064bb07-e0de-4474-aa41-1bf90d98591c}" enableZRange="0" mapFlags="0" opacity="1" position="0,17,mm" visibility="1" drawCanvasItems="true" background="true" positionLock="false" size="297,181,mm">
+  <FrameColor blue="0" red="0" green="0" alpha="255"/>
+  <BackgroundColor blue="255" red="255" green="255" alpha="255"/>
+  <LayoutObject>
+   <dataDefinedProperties>
+    <Option type="Map">
+     <Option value="" type="QString" name="name"/>
+     <Option name="properties"/>
+     <Option value="collection" type="QString" name="type"/>
+    </Option>
+   </dataDefinedProperties>
+   <customproperties>
+    <Option/>
+   </customproperties>
+  </LayoutObject>
+  <Extent xmin="220045.1026720326" xmax="300935.0185583829" ymin="6228937.8154620687" ymax="6278234.3635274870"/>
+  <crs>
+   <spatialrefsys nativeFormat="Wkt">
+    <wkt>PROJCRS["WGS 84 / Pseudo-Mercator",BASEGEOGCRS["WGS 84",ENSEMBLE["World Geodetic System 1984 ensemble",MEMBER["World Geodetic System 1984 (Transit)"],MEMBER["World Geodetic System 1984 (G730)"],MEMBER["World Geodetic System 1984 (G873)"],MEMBER["World Geodetic System 1984 (G1150)"],MEMBER["World Geodetic System 1984 (G1674)"],MEMBER["World Geodetic System 1984 (G1762)"],MEMBER["World Geodetic System 1984 (G2139)"],MEMBER["World Geodetic System 1984 (G2296)"],ELLIPSOID["WGS 84",6378137,298.257223563,LENGTHUNIT["metre",1]],ENSEMBLEACCURACY[2.0]],PRIMEM["Greenwich",0,ANGLEUNIT["degree",0.0174532925199433]],ID["EPSG",4326]],CONVERSION["Popular Visualisation Pseudo-Mercator",METHOD["Popular Visualisation Pseudo Mercator",ID["EPSG",1024]],PARAMETER["Latitude of natural origin",0,ANGLEUNIT["degree",0.0174532925199433],ID["EPSG",8801]],PARAMETER["Longitude of natural origin",0,ANGLEUNIT["degree",0.0174532925199433],ID["EPSG",8802]],PARAMETER["False easting",0,LENGTHUNIT["metre",1],ID["EPSG",8806]],PARAMETER["False northing",0,LENGTHUNIT["metre",1],ID["EPSG",8807]]],CS[Cartesian,2],AXIS["easting (X)",east,ORDER[1],LENGTHUNIT["metre",1]],AXIS["northing (Y)",north,ORDER[2],LENGTHUNIT["metre",1]],USAGE[SCOPE["Web mapping and visualisation."],AREA["World between 85.06°S and 85.06°N."],BBOX[-85.06,-180,85.06,180]],ID["EPSG",3857]]</wkt>
+    <proj4>+proj=merc +a=6378137 +b=6378137 +lat_ts=0 +lon_0=0 +x_0=0 +y_0=0 +k=1 +units=m +nadgrids=@null +wktext +no_defs</proj4>
+    <srsid>3857</srsid>
+    <srid>3857</srid>
+    <authid>EPSG:3857</authid>
+    <description>WGS 84 / Pseudo-Mercator</description>
+    <projectionacronym>merc</projectionacronym>
+    <ellipsoidacronym>EPSG:7030</ellipsoidacronym>
+    <geographicflag>false</geographicflag>
+   </spatialrefsys>
+  </crs>
+  <LayerSet>
+   <Layer source="/Users/nono0302/Desktop/SIG_QGISM1S1/TP4. Paul ou localisation sous contraintes/Donnees_Creees/Raster_tous_criteres_modeleur.tif" provider="gdal" name="Raster_tous_criteres_modeleur">Raster_tous_criteres_modeleur_489aaf5f_8209_4a17_80c8_4497428bddbb</Layer>
+   <Layer source="crs=EPSG:3857&amp;format&amp;tilePixelRatio=1&amp;type=xyz&amp;url=https://tile.openstreetmap.org/%7Bz%7D/%7Bx%7D/%7By%7D.png&amp;zmax=19&amp;zmin=0" provider="wms" name="OpenStreetMap">_5adac70d_0345_4ccb_9cd1_ac4f9def1eda</Layer>
+  </LayerSet>
+  <ComposerMapOverview position="3" show="1" blendMode="0" centered="0" inverted="0" name="Emprise de la carte de détail" uuid="{5ad7e4c4-3114-482a-ad87-e0b49abe9649}" frameMap="{48518c5c-5161-43ab-97e7-f68be55546e2}">
+   <symbol is_animated="0" type="fill" clip_to_extent="1" force_rhr="0" name="" frame_rate="10" alpha="1">
+    <data_defined_properties>
+     <Option type="Map">
+      <Option value="" type="QString" name="name"/>
+      <Option name="properties"/>
+      <Option value="collection" type="QString" name="type"/>
+     </Option>
+    </data_defined_properties>
+    <layer enabled="1" pass="0" class="SimpleFill" locked="0" id="{29587cd9-e874-48a4-b0ce-c669f80200a7}">
+     <Option type="Map">
+      <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale"/>
+      <Option value="255,255,255,20,rgb:1,1,1,0.0784314" type="QString" name="color"/>
+      <Option value="bevel" type="QString" name="joinstyle"/>
+      <Option value="0,0" type="QString" name="offset"/>
+      <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale"/>
+      <Option value="MM" type="QString" name="offset_unit"/>
+      <Option value="255,255,255,255,rgb:1,1,1,1" type="QString" name="outline_color"/>
+      <Option value="solid" type="QString" name="outline_style"/>
+      <Option value="0.9" type="QString" name="outline_width"/>
+      <Option value="MM" type="QString" name="outline_width_unit"/>
+      <Option value="solid" type="QString" name="style"/>
+     </Option>
+     <data_defined_properties>
+      <Option type="Map">
+       <Option value="" type="QString" name="name"/>
+       <Option name="properties"/>
+       <Option value="collection" type="QString" name="type"/>
+      </Option>
+     </data_defined_properties>
+    </layer>
+   </symbol>
+   <LayoutObject>
+    <dataDefinedProperties>
+     <Option type="Map">
+      <Option value="" type="QString" name="name"/>
+      <Option name="properties"/>
+      <Option value="collection" type="QString" name="type"/>
+     </Option>
+    </dataDefinedProperties>
+    <customproperties>
+     <Option/>
+    </customproperties>
+   </LayoutObject>
+  </ComposerMapOverview>
+  <AtlasMap atlasDriven="0" scalingMode="2" margin="0.10000000000000001"/>
+  <labelBlockingItems/>
+  <atlasClippingSettings enabled="0" forceLabelsInside="0" restrictLayers="0" clippingType="1">
+   <layersToClip/>
+  </atlasClippingSettings>
+  <itemClippingSettings enabled="0" clipSource="" forceLabelsInside="0" clippingType="1"/>
+ </LayoutItem>
+ <customproperties>
+  <Option type="Map">
+   <Option value="png" type="QString" name="atlasRasterFormat"/>
+   <Option value="true" type="bool" name="singleFile"/>
+  </Option>
+ </customproperties>
+ <Atlas enabled="0" hideCoverage="0" coverageLayer="" filterFeatures="0" pageNameExpression="" sortFeatures="0" filenamePattern="'output_'||@atlas_featurenumber"/>
+</Layout>
