@@ -1,0 +1,60 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="grJd5PbBQ8I-6zB9ZLZz">
+    <mxGraphModel dx="1288" dy="724" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0" adaptiveColors="auto">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="c1" parent="1" style="text;html=1;align=center;fontSize=22;fontStyle=1;fontColor=#1B2A4A;" value="Diagramme de classes UML — Schéma relationnel PostgreSQL (Arbres de Paris)" vertex="1">
+          <mxGeometry height="34" width="1250" x="20" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="c2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingRight=6;spacingTop=2;fontSize=13;fillColor=#F7F9FC;strokeColor=#1B2A4A;" value="&lt;div style=&quot;text-align:center;&quot;&gt;«table»&lt;br&gt;&lt;b&gt;arrondissements_paris&lt;/b&gt;&lt;/div&gt;&lt;hr size=&quot;1&quot; style=&quot;border-color:#1B2A4A;&quot;&gt;code_insee : VARCHAR(5) {PK}&lt;br&gt;nom_arrt : VARCHAR(50)&lt;br&gt;surface_ha : NUMERIC&lt;br&gt;geom : GEOMETRY(Polygon, 2154)" vertex="1">
+          <mxGeometry height="150" width="320" x="40" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="c3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingRight=6;spacingTop=2;fontSize=13;fillColor=#F7F9FC;strokeColor=#1B2A4A;" value="&lt;div style=&quot;text-align:center;&quot;&gt;«table»&lt;br&gt;&lt;b&gt;arbres&lt;/b&gt;&lt;/div&gt;&lt;hr size=&quot;1&quot; style=&quot;border-color:#1B2A4A;&quot;&gt;id_arbre : INT {PK}&lt;br&gt;id_arbre_source : VARCHAR(50)&lt;br&gt;domanialite : VARCHAR(100)&lt;br&gt;arrondissement : VARCHAR(50)&lt;br&gt;code_insee : VARCHAR(5) {FK}&lt;br&gt;genre : VARCHAR(100)&lt;br&gt;espece : VARCHAR(100)&lt;br&gt;nom_commun : VARCHAR(150)&lt;br&gt;nom_scientifique_complet : VARCHAR(150) {FK, nullable}&lt;br&gt;circonference_cm : NUMERIC&lt;br&gt;hauteur_m : NUMERIC&lt;br&gt;stade_developpement : VARCHAR(50)&lt;br&gt;remarquable : BOOLEAN&lt;br&gt;geom : GEOMETRY(Point, 2154)&lt;br&gt;latitude : DOUBLE PRECISION&lt;br&gt;longitude : DOUBLE PRECISION&lt;br&gt;date_import : TIMESTAMP" vertex="1">
+          <mxGeometry height="360" width="380" x="450" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="c4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingRight=6;spacingTop=2;fontSize=13;fillColor=#F7F9FC;strokeColor=#1B2A4A;" value="&lt;div style=&quot;text-align:center;&quot;&gt;«table»&lt;br&gt;&lt;b&gt;essence_arboclimat&lt;/b&gt;&lt;/div&gt;&lt;hr size=&quot;1&quot; style=&quot;border-color:#1B2A4A;&quot;&gt;id_essence : SERIAL {PK}&lt;br&gt;nom_scientifique : VARCHAR(150) {unique}&lt;br&gt;famille : VARCHAR(100)&lt;br&gt;genre : VARCHAR(100)&lt;br&gt;indice_biodiversite : INT&lt;br&gt;indice_climatique : INT&lt;br&gt;potentiel_stockage_co2 : VARCHAR(50)&lt;br&gt;tolerance_secheresse : VARCHAR(50)" vertex="1">
+          <mxGeometry height="210" width="330" x="920" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="c5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingRight=6;spacingTop=2;fontSize=13;fillColor=#F7F9FC;strokeColor=#1B2A4A;" value="&lt;div style=&quot;text-align:center;&quot;&gt;«table»&lt;br&gt;&lt;b&gt;log_import&lt;/b&gt;&lt;/div&gt;&lt;hr size=&quot;1&quot; style=&quot;border-color:#1B2A4A;&quot;&gt;id_import : SERIAL {PK}&lt;br&gt;date_import : TIMESTAMP&lt;br&gt;nb_arbres_traites : INT&lt;br&gt;nb_arbres_inseres : INT&lt;br&gt;nb_rejets : INT&lt;br&gt;statut : StatutImport&lt;br&gt;message_log : TEXT" vertex="1">
+          <mxGeometry height="180" width="330" x="920" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="c6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingRight=6;spacingTop=2;fontSize=13;fillColor=#FFFFFF;strokeColor=#5A626E;" value="&lt;div style=&quot;text-align:center;&quot;&gt;«enumeration»&lt;br&gt;&lt;b&gt;StatutImport&lt;/b&gt;&lt;/div&gt;&lt;hr size=&quot;1&quot; style=&quot;border-color:#5A626E;&quot;&gt;SUCCESS&lt;br&gt;FAILED" vertex="1">
+          <mxGeometry height="80" width="170" x="660" y="500" as="geometry" />
+        </mxCell>
+        <mxCell id="c7" edge="1" parent="1" source="c5" style="html=1;endArrow=open;dashed=1;strokeColor=#8A94A6;labelBackgroundColor=default;defaultLabelBackgroundColor=page;labelPlacement=auto;" target="c6" value="«use»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c8" edge="1" parent="1" source="c2" style="html=1;endArrow=none;strokeColor=#1B2A4A;strokeWidth=1.5;exitY=0.35;entryY=0.35;exitX=1;entryX=0;fontSize=12;labelBackgroundColor=default;defaultLabelBackgroundColor=page;labelPlacement=auto;" target="c3" value="localise ►">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c8a" connectable="0" parent="c8" style="edgeLabel;resizable=0;html=1;align=left;verticalAlign=bottom;fontSize=13;labelBackgroundColor=default;defaultLabelBackgroundColor=page;" value="1" vertex="1">
+          <mxGeometry relative="1" x="-0.8" as="geometry">
+            <mxPoint y="-4" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c8b" connectable="0" parent="c8" style="edgeLabel;resizable=0;html=1;align=right;verticalAlign=bottom;fontSize=13;labelBackgroundColor=default;defaultLabelBackgroundColor=page;" value="0..*" vertex="1">
+          <mxGeometry relative="1" x="0.8" as="geometry">
+            <mxPoint y="-4" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c9" edge="1" parent="1" source="c4" style="html=1;endArrow=none;strokeColor=#1B2A4A;strokeWidth=1.5;exitX=0;exitY=0.35;entryX=1;entryY=0.35;fontSize=12;labelBackgroundColor=default;defaultLabelBackgroundColor=page;labelPlacement=auto;" target="c3" value="◄ caractérise">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c9a" connectable="0" parent="c9" style="edgeLabel;resizable=0;html=1;align=right;verticalAlign=bottom;fontSize=13;labelBackgroundColor=default;defaultLabelBackgroundColor=page;" value="0..1" vertex="1">
+          <mxGeometry relative="1" x="-0.8" as="geometry">
+            <mxPoint y="-4" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c9b" connectable="0" parent="c9" style="edgeLabel;resizable=0;html=1;align=left;verticalAlign=bottom;fontSize=13;labelBackgroundColor=default;defaultLabelBackgroundColor=page;" value="0..*" vertex="1">
+          <mxGeometry relative="1" x="0.8" as="geometry">
+            <mxPoint y="-4" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c10" parent="1" style="shape=note;size=12;whiteSpace=wrap;html=1;align=left;spacing=8;fontSize=12;fillColor=#FFF9DB;strokeColor=#E9D58A;" value="Une valeur NULL de nom_scientifique_complet (taxon non reconnu, ≈ 14 %) explique la multiplicité 0..1 côté essence_arboclimat." vertex="1">
+          <mxGeometry height="90" width="320" x="40" y="300" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
