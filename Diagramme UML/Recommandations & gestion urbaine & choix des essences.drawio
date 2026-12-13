@@ -1,0 +1,97 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="ad5zDPod2jUk4TXHgOXn">
+    <mxGraphModel dx="1051" dy="591" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0" adaptiveColors="auto">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="c1" parent="1" style="text;html=1;align=center;fontSize=22;fontStyle=1;fontColor=#1B2A4A;" value="Diagramme de paquetages UML — Recommandations (Partie 6) : gestion urbaine &amp; choix des essences" vertex="1">
+          <mxGeometry height="34" width="1620" x="20" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="c3" parent="1" style="shape=folder;tabWidth=170;tabHeight=22;tabPosition=left;html=1;whiteSpace=wrap;container=1;pointerEvents=0;collapsible=0;verticalAlign=top;spacingTop=22;fontSize=15;fillColor=#EEF8F0;strokeColor=#2E8B57;strokeWidth=2;" value="«package»&lt;br&gt;&lt;b&gt;I. Sélection &amp;amp; Palette Végétale Résiliente&lt;/b&gt;" vertex="1">
+          <mxGeometry height="470" width="520" x="20" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="c4" parent="c3" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingRight=6;spacingTop=2;fontSize=12;fillColor=#D6F0DD;strokeColor=#2E8B57;" value="&lt;div style=&quot;text-align:center;&quot;&gt;«règle»&lt;br&gt;&lt;b&gt;Diversification Taxonomique (Règle 10-20-30)&lt;/b&gt;&lt;/div&gt;&lt;hr size=&quot;1&quot; style=&quot;border-color:#2E8B57;&quot;&gt;{ espèce ≤ 10 %, genre ≤ 20 %, famille ≤ 30 % }&lt;br&gt;objectif = &amp;quot;Résilience face aux épidémies et bio-agresseurs&amp;quot;&lt;br&gt;application = &amp;quot;Réduire la prédominance des platanes et marronniers&amp;quot;" vertex="1">
+          <mxGeometry height="118" width="490" x="15" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="c5" parent="c3" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingRight=6;spacingTop=2;fontSize=12;fillColor=#D6F0DD;strokeColor=#2E8B57;" value="&lt;div style=&quot;text-align:center;&quot;&gt;«critère»&lt;br&gt;&lt;b&gt;Adaptation au Changement Climatique&lt;/b&gt;&lt;/div&gt;&lt;hr size=&quot;1&quot; style=&quot;border-color:#2E8B57;&quot;&gt;attributs = &amp;quot;Indice d&amp;#x27;adaptation climatique ≥ 4, forte tolérance sécheresse &amp;amp; ICU&amp;quot;&lt;br&gt;essencesPhares = &amp;quot;Quercus ilex, Celtis australis, Acer monspessulanum, Tilia tomentosa&amp;quot;" vertex="1">
+          <mxGeometry height="118" width="490" x="15" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="c6" parent="c3" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingRight=6;spacingTop=2;fontSize=12;fillColor=#D6F0DD;strokeColor=#2E8B57;" value="&lt;div style=&quot;text-align:center;&quot;&gt;«critère»&lt;br&gt;&lt;b&gt;Valeur Écologique &amp;amp; Biodiversité&lt;/b&gt;&lt;/div&gt;&lt;hr size=&quot;1&quot; style=&quot;border-color:#2E8B57;&quot;&gt;attributs = &amp;quot;Indice de biodiversité ArboClimat élevé, essences mellifères, nectarifères&amp;quot;&lt;br&gt;objectif = &amp;quot;Maintien des corridors écologiques et de la faune aviaire&amp;quot;" vertex="1">
+          <mxGeometry height="118" width="490" x="15" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="c7" parent="1" style="shape=folder;tabWidth=170;tabHeight=22;tabPosition=left;html=1;whiteSpace=wrap;container=1;pointerEvents=0;collapsible=0;verticalAlign=top;spacingTop=22;fontSize=15;fillColor=#EAF6F6;strokeColor=#1F7A7A;strokeWidth=2;" value="«package»&lt;br&gt;&lt;b&gt;II. Aménagements &amp;amp; Pratiques Sylvicoles&lt;/b&gt;" vertex="1">
+          <mxGeometry height="470" width="520" x="560" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="c8" parent="c7" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingRight=6;spacingTop=2;fontSize=12;fillColor=#CDEBEB;strokeColor=#1F7A7A;" value="&lt;div style=&quot;text-align:center;&quot;&gt;«recommandation»&lt;br&gt;&lt;b&gt;Restauration des Sols &amp;amp; Fosses d&amp;#x27;Arbres&lt;/b&gt;&lt;/div&gt;&lt;hr size=&quot;1&quot; style=&quot;border-color:#1F7A7A;&quot;&gt;actions = &amp;quot;Désimperméabilisation, tranchées continues, noues d&amp;#x27;infiltration&amp;quot;&lt;br&gt;impact = &amp;quot;Apport hydrique naturel, moins de compactage racinaire&amp;quot;" vertex="1">
+          <mxGeometry height="118" width="490" x="15" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="c9" parent="c7" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingRight=6;spacingTop=2;fontSize=12;fillColor=#CDEBEB;strokeColor=#1F7A7A;" value="&lt;div style=&quot;text-align:center;&quot;&gt;«recommandation»&lt;br&gt;&lt;b&gt;Sylviculture Urbaine &amp;amp; Taille Douce&lt;/b&gt;&lt;/div&gt;&lt;hr size=&quot;1&quot; style=&quot;border-color:#1F7A7A;&quot;&gt;actions = &amp;quot;Taille raisonnée (port naturel), bois mort conservé en parc&amp;quot;&lt;br&gt;focus = &amp;quot;Protection stricte des Arbres Remarquables&amp;quot;" vertex="1">
+          <mxGeometry height="118" width="490" x="15" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="c10" parent="c7" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingRight=6;spacingTop=2;fontSize=12;fillColor=#CDEBEB;strokeColor=#1F7A7A;" value="&lt;div style=&quot;text-align:center;&quot;&gt;«recommandation»&lt;br&gt;&lt;b&gt;Plantations Multi-Strates&lt;/b&gt;&lt;/div&gt;&lt;hr size=&quot;1&quot; style=&quot;border-color:#1F7A7A;&quot;&gt;actions = &amp;quot;Arbres + arbustes + strate herbacée (micro-écosystèmes)&amp;quot;&lt;br&gt;objectif = &amp;quot;Baisse de la température de surface par évapotranspiration&amp;quot;" vertex="1">
+          <mxGeometry height="118" width="490" x="15" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="c11" parent="1" style="shape=folder;tabWidth=170;tabHeight=22;tabPosition=left;html=1;whiteSpace=wrap;container=1;pointerEvents=0;collapsible=0;verticalAlign=top;spacingTop=22;fontSize=15;fillColor=#EAF6F6;strokeColor=#1F7A7A;strokeWidth=2;" value="«package»&lt;br&gt;&lt;b&gt;III. Gouvernance, Suivi &amp;amp; Pilotage par la Donnée&lt;/b&gt;" vertex="1">
+          <mxGeometry height="470" width="520" x="1100" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="c12" parent="c11" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingRight=6;spacingTop=2;fontSize=12;fillColor=#CDEBEB;strokeColor=#1F7A7A;" value="&lt;div style=&quot;text-align:center;&quot;&gt;«pratique»&lt;br&gt;&lt;b&gt;Monitoring Numérique &amp;amp; SIG Dynamique&lt;/b&gt;&lt;/div&gt;&lt;hr size=&quot;1&quot; style=&quot;border-color:#1F7A7A;&quot;&gt;outils = &amp;quot;PostGIS temps réel, capteurs d&amp;#x27;humidité des sols, LiDAR, drone&amp;quot;&lt;br&gt;objectif = &amp;quot;Maintenance prédictive des arbres en stress hydrique&amp;quot;" vertex="1">
+          <mxGeometry height="118" width="490" x="15" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="c13" parent="c11" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingRight=6;spacingTop=2;fontSize=12;fillColor=#CDEBEB;strokeColor=#1F7A7A;" value="&lt;div style=&quot;text-align:center;&quot;&gt;«pratique»&lt;br&gt;&lt;b&gt;Science Participative &amp;amp; Signalement&lt;/b&gt;&lt;/div&gt;&lt;hr size=&quot;1&quot; style=&quot;border-color:#1F7A7A;&quot;&gt;application = &amp;quot;Signalement citoyen (arbres malades, cassés), inventaire collaboratif&amp;quot;&lt;br&gt;bénéfice = &amp;quot;Réactivité accrue des services des espaces verts&amp;quot;" vertex="1">
+          <mxGeometry height="118" width="490" x="15" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="c14" parent="c11" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingRight=6;spacingTop=2;fontSize=12;fillColor=#CDEBEB;strokeColor=#1F7A7A;" value="&lt;div style=&quot;text-align:center;&quot;&gt;«pratique»&lt;br&gt;&lt;b&gt;Cadre Normatif &amp;amp; Guide de Plantation&lt;/b&gt;&lt;/div&gt;&lt;hr size=&quot;1&quot; style=&quot;border-color:#1F7A7A;&quot;&gt;livrable = &amp;quot;Guide municipal annuel des essences résilientes&amp;quot;&lt;br&gt;gouvernance = &amp;quot;Standardisation inter-arrondissements&amp;quot;" vertex="1">
+          <mxGeometry height="118" width="490" x="15" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="c15" parent="1" style="shape=folder;tabWidth=170;tabHeight=22;tabPosition=left;html=1;whiteSpace=wrap;container=1;pointerEvents=0;collapsible=0;verticalAlign=top;spacingTop=22;fontSize=15;fillColor=#FFF7E6;strokeColor=#D9901A;strokeWidth=2;" value="«package»&lt;br&gt;&lt;b&gt;IV. Matrice d&#39;Adéquation Contextuelle (Aide à la Décision)&lt;/b&gt;" vertex="1">
+          <mxGeometry height="230" width="1150" x="250" y="640" as="geometry" />
+        </mxCell>
+        <mxCell id="c16" parent="c15" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingRight=6;spacingTop=2;fontSize=12;fillColor=#FDE8B8;strokeColor=#D9901A;" value="&lt;div style=&quot;text-align:center;&quot;&gt;«contexte»&lt;br&gt;&lt;b&gt;Alignement de Voirie (Contraint)&lt;/b&gt;&lt;/div&gt;&lt;hr size=&quot;1&quot; style=&quot;border-color:#D9901A;&quot;&gt;contraintes = &amp;quot;Espace racinaire restreint, pollution routière&amp;quot;&lt;br&gt;essences = &amp;quot;Sophora japonica, Gleditsia triacanthos, Ostrya carpinifolia&amp;quot;" vertex="1">
+          <mxGeometry height="130" width="360" x="15" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="c17" parent="c15" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingRight=6;spacingTop=2;fontSize=12;fillColor=#FDE8B8;strokeColor=#D9901A;" value="&lt;div style=&quot;text-align:center;&quot;&gt;«contexte»&lt;br&gt;&lt;b&gt;Parcs &amp;amp; Grands Espaces Verts&lt;/b&gt;&lt;/div&gt;&lt;hr size=&quot;1&quot; style=&quot;border-color:#D9901A;&quot;&gt;contraintes = &amp;quot;Volume de canopée libre, sol perméable profond&amp;quot;&lt;br&gt;essences = &amp;quot;Quercus robur, Cedrus libani, Fagus sylvatica&amp;quot;" vertex="1">
+          <mxGeometry height="130" width="360" x="390" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="c18" parent="c15" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingRight=6;spacingTop=2;fontSize=12;fillColor=#FDE8B8;strokeColor=#D9901A;" value="&lt;div style=&quot;text-align:center;&quot;&gt;«contexte»&lt;br&gt;&lt;b&gt;Cours d&amp;#x27;Écoles &amp;amp; Places (Oasis)&lt;/b&gt;&lt;/div&gt;&lt;hr size=&quot;1&quot; style=&quot;border-color:#D9901A;&quot;&gt;contraintes = &amp;quot;Ombrage rapide, essences non toxiques ni allergisantes&amp;quot;&lt;br&gt;essences = &amp;quot;Morus alba, Koelreuteria paniculata, Carpinus betulus&amp;quot;" vertex="1">
+          <mxGeometry height="130" width="360" x="765" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="c19" parent="1" style="shape=folder;tabWidth=170;tabHeight=22;tabPosition=left;html=1;whiteSpace=wrap;container=1;pointerEvents=0;collapsible=0;verticalAlign=top;spacingTop=22;fontSize=15;fillColor=#EAF6F1;strokeColor=#2A8C6E;strokeWidth=2;" value="«package»&lt;br&gt;&lt;b&gt;Objectifs &amp;amp; Services Écosystémiques Visés (Horizon 2030-2050)&lt;/b&gt;" vertex="1">
+          <mxGeometry height="230" width="1250" x="20" y="960" as="geometry" />
+        </mxCell>
+        <mxCell id="c20" parent="c19" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingRight=6;spacingTop=2;fontSize=12;fillColor=#CFEDE2;strokeColor=#2A8C6E;" value="&lt;div style=&quot;text-align:center;&quot;&gt;«objectif»&lt;br&gt;&lt;b&gt;Atténuation des Îlots de Chaleur (ICU)&lt;/b&gt;&lt;/div&gt;&lt;hr size=&quot;1&quot; style=&quot;border-color:#2A8C6E;&quot;&gt;effet = &amp;quot;Baisse de 2 à 4 °C de la température ressentie locale (ombrage, évapotranspiration)&amp;quot;" vertex="1">
+          <mxGeometry height="130" width="393" x="15" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="c21" parent="c19" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingRight=6;spacingTop=2;fontSize=12;fillColor=#CFEDE2;strokeColor=#2A8C6E;" value="&lt;div style=&quot;text-align:center;&quot;&gt;«objectif»&lt;br&gt;&lt;b&gt;Augmentation du Stockage Carbone (+25 %)&lt;/b&gt;&lt;/div&gt;&lt;hr size=&quot;1&quot; style=&quot;border-color:#2A8C6E;&quot;&gt;effet = &amp;quot;Optimisation de la biomasse aérienne grâce à des essences à fort développement&amp;quot;" vertex="1">
+          <mxGeometry height="130" width="393" x="423" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="c22" parent="c19" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingRight=6;spacingTop=2;fontSize=12;fillColor=#CFEDE2;strokeColor=#2A8C6E;" value="&lt;div style=&quot;text-align:center;&quot;&gt;«objectif»&lt;br&gt;&lt;b&gt;Résilience Sanitaire de la Canopée&lt;/b&gt;&lt;/div&gt;&lt;hr size=&quot;1&quot; style=&quot;border-color:#2A8C6E;&quot;&gt;effet = &amp;quot;Risque de dépérissement généralisé fortement réduit grâce à la mixité génétique&amp;quot;" vertex="1">
+          <mxGeometry height="130" width="393" x="831" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="c23" edge="1" parent="1" source="c3" style="html=1;dashed=1;endArrow=open;endSize=12;fontSize=13;strokeColor=#3F4A5A;labelBackgroundColor=default;defaultLabelBackgroundColor=page;labelPlacement=auto;" target="c7" value="«guide»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c24" edge="1" parent="1" source="c7" style="html=1;dashed=1;endArrow=open;endSize=12;fontSize=13;strokeColor=#3F4A5A;labelBackgroundColor=default;defaultLabelBackgroundColor=page;labelPlacement=auto;" target="c11" value="«alimente»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c25" edge="1" parent="1" source="c3" style="html=1;dashed=1;endArrow=open;endSize=12;fontSize=13;strokeColor=#3F4A5A;labelBackgroundColor=default;exitX=0.7;exitY=1;entryX=0.3;entryY=0;defaultLabelBackgroundColor=page;labelPlacement=auto;" target="c15" value="«guide»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c26" edge="1" parent="1" source="c7" style="html=1;dashed=1;endArrow=open;endSize=12;fontSize=13;strokeColor=#3F4A5A;labelBackgroundColor=default;defaultLabelBackgroundColor=page;labelPlacement=auto;" target="c15" value="«implémente»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c27" edge="1" parent="1" source="c11" style="html=1;dashed=1;endArrow=open;endSize=12;fontSize=13;strokeColor=#3F4A5A;labelBackgroundColor=default;exitX=0.3;exitY=1;entryX=0.8;entryY=0;defaultLabelBackgroundColor=page;labelPlacement=auto;" target="c15" value="«implémente»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c28" edge="1" parent="1" source="c15" style="html=1;dashed=1;endArrow=open;endSize=12;fontSize=13;strokeColor=#3F4A5A;labelBackgroundColor=default;exitX=0.4;exitY=1;entryX=0.6;entryY=0;defaultLabelBackgroundColor=page;labelPlacement=auto;" target="c19" value="«génère»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c29" edge="1" parent="1" source="c3" style="html=1;dashed=1;endArrow=open;endSize=12;fontSize=13;strokeColor=#3F4A5A;labelBackgroundColor=default;exitX=0.03;exitY=1;entryX=0.012;entryY=0;defaultLabelBackgroundColor=page;labelPlacement=auto;" target="c19" value="«génère»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c30" edge="1" parent="1" source="c11" style="html=1;dashed=1;endArrow=open;endSize=12;fontSize=13;strokeColor=#3F4A5A;labelBackgroundColor=default;exitX=0.85;exitY=1;entryX=1;entryY=0.3;edgeStyle=orthogonalEdgeStyle;defaultLabelBackgroundColor=page;labelPlacement=auto;" target="c19" value="«génère»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
