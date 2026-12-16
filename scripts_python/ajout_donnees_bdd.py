@@ -1,6 +1,6 @@
 """Fichier d'ajout des données corrigés dans nos tables Postgres"""
 
-import pandas as pd
+import pandas as pandas
 from psycopg2 import sql
 from psycopg2.extras import execute_values
 from connexion_bdd import connexion_bdd
@@ -48,9 +48,13 @@ COLONNES_ARBRES = [
 def ajouter_donnees(nom_table, colonnes, dataframe):
     """Ajoute les colonnes d'un DataFrame dans la table indiquée"""
     # Remplace les valeurs manquantes de pandas par NULL dans PostgreSQL
-    donnees = dataframe[colonnes].astype(object)
-    donnees = donnees.where(pd.notna(donnees), None)
-    lignes = donnees.itertuples(index=False, name=None)
+    donnees = dataframe[colonnes].astype(
+        object
+    )  # Permet aux données de contenir des objets Python tels que None
+    donnees = donnees.where(pandas.notna(donnees), None)  # Donnée manquante = None
+    lignes = donnees.itertuples(
+        index=False, name=None
+    )  # Itérateur : permet de boucler sur cette variable
 
     connexion_bdd_en_cours = connexion_bdd()
     curseur = None
@@ -60,12 +64,16 @@ def ajouter_donnees(nom_table, colonnes, dataframe):
         curseur.execute("START TRANSACTION;")
 
         # Identifie les noms de table et de colonnes dans la requête
+        # sql.SQL et sql.Identifier pour éviter les problèmes de caractères type " et ' notamment
         requete = sql.SQL("INSERT INTO {} ({}) VALUES %s").format(
             sql.Identifier(nom_table),
-            sql.SQL(", ").join(sql.Identifier(colonne) for colonne in colonnes),
+            sql.SQL(", ").join(
+                sql.Identifier(colonne) for colonne in colonnes
+            ),  # Compréhension de liste
         )
 
         # Insère les lignes par lots de 1000 pour éviter le lag
+        # execute_values remplace le %s
         execute_values(curseur, requete, lignes, page_size=1000)
         curseur.execute("COMMIT;")
 
@@ -89,18 +97,17 @@ def ajouter_essences():
 def ajouter_arbres():
     """Ajoute les arbres de Paris dans la base"""
     arbres = inventaire_arbres()
-    essences = essences_arbres()
+    essences = essences_arbres()  # Pour la jointure
 
-    # La table des essences doit être remplie avant celle des arbres
-    # On récupère les taxons connus dans le CSV des essences
+    # On récupère les taxons connus dans le CSV des essences (sans doublons)
     taxons = set(essences["taxon"].dropna())
 
     # Pour chaque arbre, vérifie si sa valeur correspond à un taxon connu
     correspondance = arbres["jointure_espece"].isin(taxons)
 
-    # Les valeurs inconnues ne respecteraient pas la clé étrangère SQL
-    # On garde ces arbres, mais on remplace leur valeur par NULL dans la base
+    # Pas de correspondance pour la jointure ? jointure_espece = NULL
     sans_correspondance = correspondance == False
+    # Modification [ligne, colonne]
     arbres.loc[sans_correspondance, "jointure_espece"] = None
 
     ajouter_donnees("arbres", COLONNES_ARBRES, arbres)
