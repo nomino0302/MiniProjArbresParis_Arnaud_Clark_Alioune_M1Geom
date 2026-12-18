@@ -14,6 +14,7 @@ def creer_vues():
         return
 
     # Indicateurs carbone
+    # NULLIF(a, b) renvoie NULL si a = b
     carbone = """
         COUNT(*) AS nb_arbres,
         COUNT(e.stockage_carbone) AS nb_arbres_avec_note_carbone,
@@ -24,6 +25,7 @@ def creer_vues():
     """
 
     # Indicateurs de robustesse
+    # COUNT FILTER (WHERE ...) : compte parmi les lignes selectionnées
     robustesse = """
         COUNT(*) FILTER (WHERE e.resilience_essence >= %(seuil)s) AS nb_arbres_adaptes,
         COUNT(*) FILTER (WHERE e.resilience_essence < %(seuil)s) AS nb_arbres_non_adaptes,
@@ -49,7 +51,9 @@ def creer_vues():
         curseur = connexion.cursor()
         curseur.execute("START TRANSACTION;")
 
-        # Création d'une vue qui dépend de nos 2 tables : peut être directement utilisée dans QGIS
+        # Création des vues qui dépendent de nos 2 tables : peut être directement utilisée dans QGIS
+
+        # Bilan par arrondissement
         curseur.execute(
             f"""
             CREATE OR REPLACE VIEW bilan_par_arrondissement AS
@@ -60,7 +64,7 @@ def creer_vues():
             parametres,
         )
 
-        # Bilan par espèce
+        # Bilan par espèce (genre + espece = nom scientifique)
         curseur.execute(f"""
             CREATE OR REPLACE VIEW bilan_par_espece AS
             SELECT a.genre, a.espece, {carbone}

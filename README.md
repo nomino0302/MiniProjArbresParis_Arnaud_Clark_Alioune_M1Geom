@@ -2,6 +2,11 @@
 
 ## 1. Présentation
 
+- Codes sources : `scripts_python/` et `analyse statistique/analyse statistique.R`
+- Données produites : `donnees_propres/` et `livrables/`
+- Slides : `livrables/DiapoMiniProjetM1Geom_Arnaud_Alioune_Clark.pdf`
+- Rapport : `livrables/synthèse info .pdf`
+- Projet QGIS : `qgis/Projet QGIS/arbresparis.qgz`
 
 ## 2. Prérequis
 
@@ -239,7 +244,7 @@ git pull
 Avant d'exécuter les commandes suivantes, se déplacer dans le dossier contenant le projet Python et son fichier `requirements.txt`.
 
 ```bash
-cd chemin/du/projet_python
+cd scripts_python
 ```
 
 ### 4.2. Créer un environnement virtuel
@@ -347,7 +352,7 @@ Les modifications du fichier `requirements.txt` doivent être envoyées sur GitH
 Si le projet utilise Pytest :
 
 ```bash
-python -m pytest
+python -m pytest -v tests/tests_SQL_bdd.py
 ```
 
 ### 4.8. Désactiver l'environnement virtuel
