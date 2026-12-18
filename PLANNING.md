@@ -129,7 +129,7 @@ Rituels maintenus :
 - Répartition équilibrée du temps de parole sur les pôles FME, Python/BDD et
   QGIS/R.
 - Filages chronométrés et simulation de questions du jury (dont les 2 tests
-  Pytest en échec, le basculement vers R et le paradoxe carbone-résilience).
+  Pytest en échec, le basculement vers R et le paradoxe carbone-résilience)...
 
 ================================================================================
                         DIAGRAMME DE GANTT 
